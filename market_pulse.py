@@ -445,7 +445,7 @@ def pick_mode(now: dt.datetime, st: dict) -> str:
     if now.weekday() >= 5:
         return "breaking"
     d, h, m = now.strftime("%Y-%m-%d"), now.hour, now.minute
-    if not st["sent"].get(f"morning:{d}") and 7 <= h < 9:
+    if not st["sent"].get(f"morning:{d}") and 7 <= h < 11:
         return "morning"
     if 8 <= h <= 15 and not st["sent"].get(f"hourly:{d}T{h:02d}"):
         return "hourly"
