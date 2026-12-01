@@ -7,6 +7,8 @@ on:
     # The script decides what to send (morning / hourly / evening / breaking).
     - cron: "7,37 11-23 * * *"
     - cron: "17 0-10 * * *"
+  # Backup trigger: cron-job.org calls the workflow_dispatch API at :22 and :52 every hour.
+  # Duplicate runs are safe: each slot (morning / hourly / evening) and every headline is sent only once.
   workflow_dispatch:
     inputs:
       mode:
@@ -26,6 +28,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # always load the newest saved state, even if this run waited in line
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
