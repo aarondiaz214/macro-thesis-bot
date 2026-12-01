@@ -2,10 +2,11 @@ name: Market Pulse (Macro Thesis bot)
 
 on:
   schedule:
-    # GitHub cron is UTC. Every 30 min from 11:00-23:30 UTC (5 AM-5:30 PM CST / 6 AM-6:30 PM CDT),
-    # plus hourly overnight for breaking-news checks. The script decides what to send.
-    - cron: "*/30 11-23 * * *"
-    - cron: "0 0-10 * * *"
+    # GitHub cron is UTC. Off-peak minutes (:07/:37, :17) because GitHub drops/delays runs at :00 and :30.
+    # Every 30 min 11:07-23:37 UTC (5 AM-5:37 PM CST), plus hourly overnight for breaking news.
+    # The script decides what to send (morning / hourly / evening / breaking).
+    - cron: "7,37 11-23 * * *"
+    - cron: "17 0-10 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -44,4 +45,10 @@ jobs:
           git config user.name "market-pulse-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p state && git add state/
-          git diff --cached --quiet || (git commit -m "pulse state" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "pulse state"
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin main && git push && break
+              sleep 5
+            done
+          fi
