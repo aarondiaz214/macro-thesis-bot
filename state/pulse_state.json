@@ -2420,6 +2420,15 @@
    "theme": "Markets",
    "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.22%",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFZ3QldOeU9yYTM2V3RoNEZEV0VfMUNBN0o0eHA0aW1uMnhkb2kyOU1LOXBaMWtfZmdNQ3pMZldqTU5ycmtRd09QdjNiYjIyS0FJSG5jT0VaN21nVzV1cVdPRlpTUnl2YkE3MTFxSTFGMnpMMkpWN1lmakRoa19WSDFBUUJiVWVBelF5czhGbF8wdVN4ZUtHNm1GejZ6eVh6VFIxQ3JlX0hNRFV2aHZJcTFVMl9GWWJvdnE0bnRfcG9tVHJBZGc?oc=5"
+  },
+  {
+   "n": 2,
+   "score": 4.5,
+   "source": "Reuters",
+   "t": "2026-12-02T00:22:21.415137-06:00",
+   "theme": "Oil & energy",
+   "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcEVoM21IS29VaHgzLVJ1Z1VtWUdrOE5RcnVCN21JMkw3bUxESmwtdVZzYzNuYnladW1icDZjQlhCVWVSQjdSYndoNkQ3RUxYX0tCOGZnZnAwSWRHN1NabF9tQXNfTnluNWFPXzVfdnk5STlKcW5VcEQzRHE1WmNHT1F5NUVMZ2pPa3djcEhtcEZ1Z0k3QV9CaGZCeDg2NHd4dURQRlpHQXBsZw?oc=5"
   }
  ],
  "feeds_seen": {
@@ -6157,6 +6166,20 @@
     "trade"
    ],
    "2026-12-01T16:52:19.302451-06:00"
+  ],
+  [
+   [
+    "attacks",
+    "extend",
+    "gains",
+    "hormuz",
+    "oil",
+    "prices",
+    "reuters",
+    "shipping",
+    "strait"
+   ],
+   "2026-12-02T00:22:21.415137-06:00"
   ]
  ],
  "seen": {
@@ -6356,6 +6379,7 @@
   "c7a9f335e15ef5c7": "2026-12-01T14:22:26.031915-06:00",
   "c7d159c7de225c85": "2026-12-01T00:46:30.700545-06:00",
   "c848fecdc8e6a6d0": "2026-12-01T16:52:19.302451-06:00",
+  "c94eee925cbd6365": "2026-12-02T00:22:21.415137-06:00",
   "c9f4c02cf95596fb": "2026-12-01T16:52:19.302451-06:00",
   "cafbc32a7dfd17a4": "2026-12-01T10:28:09.927453-06:00",
   "cb1f0b2e6db9270f": "2026-12-01T16:52:19.302451-06:00",
