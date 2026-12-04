@@ -2,69 +2,6 @@
  "day_log": [
   {
    "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-02T16:52:21.402018-06:00",
-   "theme": "Markets",
-   "title": "Anthropic IPO: 3 ETFs That Could Soon Include ANT Stock",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN19KT0NaczJ3LWdsb2paV3dsMTA0cEtfc0d4SFNvc0ZDMjEtXzZPNVdpbkN5T21PYUk3eVpBWVVfaVhOTk1WTzRKRlpqaEZxUEktcTdSeXg5QUItd01sSVNQUGxmOUkwUGI0NDl1VVdKRXhtaDhJVURWekV2M2RhZmxxaGc5THFK?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Bloomberg",
-   "t": "2026-12-02T16:52:21.402018-06:00",
-   "theme": "Markets",
-   "title": "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGVtZDNhX2dKb01pcmpEOGhoalg5aUoyNGZBZDZDQUlFb3ZxdDhHS3lKc1RRNERtbS1qTjNvdEI0TnlwRFhmdHlHZUZXcGtBWDdtQ3dWbldQSHJUMVV5bWc5bnNWWkxDNmp4MXNYa1d6Q1VBNFdtNzVhREtGNW9zUXViWHNTb090eWRqWmN2MTJJRnFkQXc?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-02T16:52:21.402018-06:00",
-   "theme": "Markets",
-   "title": "Atour: 3 Key Takeaways for Long-Term Investors",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UaHJ1dTAtU1Axa0dCWUFXM0xFM1BzR01waUszTktQeV90VDRUNUl0dXRfejVMaXlWTXptaUJqTHVDVWNUTFcydFpMemlJMzFubWVVQkx6ZXFzdHd2UjRzWnV3cGFYN3N6UTQ5WjJvWWVTVnppQzdPbExfbFkyQQ?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-02T16:52:21.402018-06:00",
-   "theme": "Markets",
-   "title": "What to Watch When Broadcom Reports on Dec. 9",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wUkdCY0xNRkR1bWM2QVR4ekM2Wm10eTN5RF9oTWRleE1WZ3djb3hseTdSYTRFN2p5ZVBKU2RwLXV5RTVQZ3o5M3VwRGw1OFZVOUpOdlh5OHU5S3NRX3I3NlluaW9PWEg3SElHQ05YYTVqdTRaWHJ6M053?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Yahoo Finance",
-   "t": "2026-12-02T16:52:21.402018-06:00",
-   "theme": "Markets",
-   "title": "Walmart, Not Nvidia, Is the Biggest Holding in This S&P 500 ETF. It Weights Companies by Sales",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXdKaFl2WXo4Zk1aaE00MkZSUzJhV3ZpWTBuMy00UVpLTHlORHZNdE9paTJPWF9YVG53bzRwREJHNUdtUm51MXM1YjItR2ZDb1Z0bk1GMzU4NDJFVko3a000YzZTR2duUmt6NXBoYkVyelotLTN4aDZ5MEFCLVFEbUFXelhkSlQ2dEppN3ZHZmZ0ZjNmallmR1NMN2M2OGpL?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "WSJ",
-   "t": "2026-12-02T16:52:21.402018-06:00",
-   "theme": "Markets",
-   "title": "Starbucks Is Open to M&A to Expand Its Reach",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLXRUUTZNWVV1eW5xd0ZoZUJVdll3WkpQUTZCMHMtd1BGeTBxMzV3Z3UtWGhFTDhxNHptd29kQVhZQWo1TUFiRDJiUEthUEUzSExXdW15MXZFbDM2Q0RXYmdfMTJ0M3Y5WDZQVmVXNjJWV19aT0lITXNMY280c2xXOThSbEtlZTl6dV95enRRQXkycmlweXc?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "WSJ",
-   "t": "2026-12-02T16:52:21.402018-06:00",
-   "theme": "Markets",
-   "title": "U.S. Stocks Mixed as AI Rebound Stalls",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTjI5QnczNzNySXFXWWlPUFVmcV94amFjNUwzbTYzcXdSZDZSVzc5ZUVLaEZCei1BOWtvMFBoWndJcEtOenRDeHF6b1Fkc3dhOWI5UUllQXJUUFEwQ2tEMjdVV3RvVXVGTm81UXlldmhIWjlSbGF3NUxXeXhNOGxrOUVFRTZ1YUZl?oc=5"
-  },
-  {
-   "n": 1,
    "score": 6.0,
    "source": "Bloomberg",
    "t": "2026-12-03T07:22:27.369046-06:00",
@@ -2699,6 +2636,15 @@
    "theme": "Markets",
    "title": "Robinhood's Weekend Trading Plan Matters Less Than You Think",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTXdZd0Nlb3ZpdGliUnZTODRobl9lRGhReHZQS01fNEY3bngzUzNtdnZYNHpmblFsZFpwR0lRN0pMNzRVSmRFeWFSbFN5RmFQaks4eGd1R1Zzc2hjM1NCd0kyV1ZnZEdPMDhKTkk5LUt5TGRjWlhCaVpfMWhKbzlKSVhUdy1Oai1yLXZlX3ZhNA?oc=5"
+  },
+  {
+   "n": 2,
+   "score": 5.5,
+   "source": "Yahoo Finance",
+   "t": "2026-12-03T22:52:24.269084-06:00",
+   "theme": "Fed & rates",
+   "title": "U.S. stock futures flat amid cybersecurity, rate hike risks; payrolls awaited",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWVNGcjZzUnFIUTVST1ZOWDFrNFpZZkF3a3ZGUjRsdUlXTkNfRTl2dXZVUm5lWFpjVHpvZE1JSTV2X0gyRjNCbG1YUTg3eVU4cmYteW9ENUN6ZHlWTHJQSlYyeUZ5aGY0dG9kd3VHTWJ3dWg4TTgyQ0N6UkpoRHFJUWJ1bEpzbjE0ZU5scWE2emF5TTZp?oc=5"
   }
  ],
  "feeds_seen": {
@@ -2741,310 +2687,6 @@
   ]
  },
  "recent": [
-  [
-   [
-    "approval",
-    "below",
-    "despite",
-    "fair",
-    "hike",
-    "looks",
-    "pcg",
-    "rate",
-    "still",
-    "stock",
-    "value"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "attacks",
-    "borders",
-    "countering",
-    "creeps",
-    "hybrid",
-    "nato",
-    "russian",
-    "split",
-    "toward",
-    "war"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "benefits",
-    "ceasefire",
-    "limits",
-    "melania",
-    "trump",
-    "ukraine"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "another",
-    "china",
-    "goods",
-    "pacific",
-    "rush",
-    "sets",
-    "shipping",
-    "tariffs",
-    "trans"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "appearance",
-    "capitol",
-    "gtc",
-    "hill",
-    "huang",
-    "jensen",
-    "makes",
-    "nvidia",
-    "surprise",
-    "visit"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "ecb",
-    "expectations",
-    "inflation",
-    "lane",
-    "sees",
-    "sign",
-    "unmoored"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "china",
-    "deploy",
-    "horizon",
-    "orbit",
-    "space",
-    "war",
-    "weapons"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "build",
-    "crude",
-    "extend",
-    "four",
-    "oil",
-    "stockpiles",
-    "weeks"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "build",
-    "climb",
-    "crude",
-    "despite",
-    "inventory",
-    "oil",
-    "prices"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "crude",
-    "distillate",
-    "eia",
-    "gasoline",
-    "rise",
-    "stocks"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "closing",
-    "deal",
-    "interim",
-    "mexico",
-    "trade"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "blindness",
-    "ceo",
-    "chair",
-    "gop",
-    "grilling",
-    "hour",
-    "house",
-    "huang",
-    "jensen",
-    "nvidia",
-    "rips",
-    "willful"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "board",
-    "circle",
-    "easy",
-    "huang",
-    "inner",
-    "jensen",
-    "nvidia",
-    "replacing",
-    "shake",
-    "wants",
-    "won"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "borderline",
-    "china",
-    "chip",
-    "espionage",
-    "mccaul",
-    "nvidia",
-    "sales",
-    "treason"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "annual",
-    "attends",
-    "capitol",
-    "conference",
-    "developer",
-    "following",
-    "hill",
-    "huang",
-    "jensen",
-    "live",
-    "nvidia",
-    "testimony",
-    "watch"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "500",
-    "fed",
-    "focus",
-    "loses",
-    "rebound",
-    "stalls",
-    "steam"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "crypto",
-    "moving",
-    "proved",
-    "street",
-    "trading",
-    "wall",
-    "works"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "huang",
-    "jensen",
-    "rebound",
-    "stalls",
-    "tech",
-    "testimony"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "barrel",
-    "bumps",
-    "cracker",
-    "failed",
-    "off",
-    "outlook",
-    "paying",
-    "rebrand",
-    "sees",
-    "strategy"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "500",
-    "briefly",
-    "correction",
-    "fell",
-    "happens",
-    "here",
-    "history",
-    "next",
-    "what"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "500",
-    "addition",
-    "companies",
-    "giant",
-    "jumps",
-    "looming",
-    "mortgage",
-    "rocket",
-    "stock"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "now",
-    "nvidia",
-    "right",
-    "smh",
-    "soxx",
-    "tiebreaker"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
-  [
-   [
-    "000",
-    "2027",
-    "500",
-    "end",
-    "hit",
-    "prediction"
-   ],
-   "2026-12-02T10:22:21.471612-06:00"
-  ],
   [
    [
     "backs",
@@ -8433,6 +8075,20 @@
     "you"
    ],
    "2026-12-03T16:52:21.551460-06:00"
+  ],
+  [
+   [
+    "awaited",
+    "cybersecurity",
+    "flat",
+    "futures",
+    "hike",
+    "payrolls",
+    "rate",
+    "risks",
+    "stock"
+   ],
+   "2026-12-03T22:52:24.269084-06:00"
   ]
  ],
  "seen": {
@@ -8564,6 +8220,7 @@
   "28406774e284a436": "2026-12-03T08:22:25.633282-06:00",
   "290692258c85da62": "2026-12-02T07:22:21.703872-06:00",
   "293ad22fff4f47c5": "2026-12-02T07:22:21.703872-06:00",
+  "295d48f9b17736d5": "2026-12-03T22:52:24.269084-06:00",
   "2968f72156d9ff75": "2026-12-01T16:52:19.302451-06:00",
   "297a9ea49ad51b3f": "2026-12-03T07:22:27.369046-06:00",
   "29a48b01d9ca8aff": "2026-12-02T14:22:22.547901-06:00",
