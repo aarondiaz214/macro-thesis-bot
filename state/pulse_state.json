@@ -1,51 +1,6 @@
 {
  "day_log": [
   {
-   "n": 1,
-   "score": 2.0,
-   "source": "Yahoo Finance",
-   "t": "2026-12-03T16:52:21.551460-06:00",
-   "theme": "Markets",
-   "title": "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds?",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmNSdGlJYnhuRGZ6OVdSaUhLM3JUUi05dUN4UDRBWlhkX20yR2hiSUExV3RPZEZKbWFpbjcxNVVKSFVraC1DdVE4RWFjMHI4UXVIcjdjSFNrQVI0ajdEZXBKR2xTdVJnVjZUdVlEUGtXUzUzMG1hc3NNSktxdkpBQzEyakc0Q1AyYkRwMmJLVGhJZw?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-03T16:52:21.551460-06:00",
-   "theme": "Markets",
-   "title": "NBCUniversal Rings the Closing Bell",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tdEtmZzZLZ3U4S3BIZktsWG1ydUs5NnFjSTktOHQ0T1ZmMHltV2JOQi1YTXlFeDV0MjRSNThEdVNNWXRSN2hPQkxQZzBkQlh3X2VuN3dVbTl6WEhaOTcyN1NfblpMQTBjT2dCOXVIaw?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-03T16:52:21.551460-06:00",
-   "theme": "Markets",
-   "title": "Lands' End: 3 Key Takeaways for Long-Term Investors",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUVNVkt1LUFXVERFUFRpbFV6UzhTb0UtU1dlU3FsRjFGTUFodzBFaDVpeTQ1dGhfU3lTTXJUSkwwSEdBdHgyUFBmUkRTVTFVX2lRTGJDYmNJQlZ3X2tXU1hsb2swanBLeFZSZU5yZGVDZGJoSXA4UDhDaW5UN0JST2RBWQ?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-03T16:52:21.551460-06:00",
-   "theme": "Markets",
-   "title": "Docusign Operating Income Jumps 63%: Rapid Earnings Reaction",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmFteXMxOWdvRlFKNkdmT05KWXdkdHZrWHBLZElCb3B3OXBzR3VwdUZTMVBEY0FlWFpLdmJsVW1sWnRkY2d2eE5CV0hjcFpCa3VaVXQ3YVFzblN3bG9GQ2laNTRvTEI1VzN4N2dSNDRKS0VqdjVZanRTRS1RRzZsWHBBdmo2d3BiODhCYUVZd2J0U2JG?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-03T16:52:21.551460-06:00",
-   "theme": "Markets",
-   "title": "Robinhood's Weekend Trading Plan Matters Less Than You Think",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTXdZd0Nlb3ZpdGliUnZTODRobl9lRGhReHZQS01fNEY3bngzUzNtdnZYNHpmblFsZFpwR0lRN0pMNzRVSmRFeWFSbFN5RmFQaks4eGd1R1Zzc2hjM1NCd0kyV1ZnZEdPMDhKTkk5LUt5TGRjWlhCaVpfMWhKbzlKSVhUdy1Oai1yLXZlX3ZhNA?oc=5"
-  },
-  {
    "n": 2,
    "score": 5.5,
    "source": "Yahoo Finance",
