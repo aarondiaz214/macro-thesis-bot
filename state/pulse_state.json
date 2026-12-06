@@ -17,6 +17,15 @@
    "theme": "Fed & rates",
    "title": "Trump Demands Fed Make \u2018Giant\u2019 Rate Cut Ahead of Expected Hike",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5"
+  },
+  {
+   "n": 2,
+   "score": 5.5,
+   "source": "Yahoo Finance",
+   "t": "2026-12-06T14:52:20.546367-06:00",
+   "theme": "Fed & rates",
+   "title": "Bitcoin Climbs 8% as Trump Calls for a \u201cGiant\u201d Rate Cut: Will the Fed Comply?",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkE4ODdNWlZTaGNSUVk2TGtlb2lQdHJFUHRDV1ZaNDBoWExtd1NSdGY4OWZseWs1VW1aVk5tT1NCZVpnZ1AtejlGTG1xOVNjQXJVOFhWeGEzMkpZZnNrU2psX2xCejFKTmNoRkNiMnFWcmxMZE5JbTdEOVI0N3VYWHBnVDVJdG51b2VFQWlWcTVKeWZxQ0Zhcw?oc=5"
   }
  ],
  "feeds_seen": {
@@ -92,6 +101,22 @@
     "trump"
    ],
    "2026-12-06T12:22:19.813292-06:00"
+  ],
+  [
+   [
+    "bitcoin",
+    "calls",
+    "climbs",
+    "comply",
+    "cut",
+    "dxy",
+    "fed",
+    "giant",
+    "rate",
+    "trump",
+    "week"
+   ],
+   "2026-12-06T14:52:20.546367-06:00"
   ]
  ],
  "seen": {
@@ -134,6 +159,7 @@
   "17ee13238a9e9b47": "2026-12-04T07:22:21.901972-06:00",
   "188d96deeea8e4de": "2026-12-03T16:52:21.551460-06:00",
   "189c94fac08e245b": "2026-12-03T16:52:21.551460-06:00",
+  "18c6efdb3dbe974a": "2026-12-06T14:52:20.546367-06:00",
   "194551b015a3eef8": "2026-12-03T15:22:23.123234-06:00",
   "1bfcb12b7a06519e": "2026-12-04T07:22:21.901972-06:00",
   "1c0da61ff7dbdf76": "2026-12-04T07:22:21.901972-06:00",
@@ -450,7 +476,6 @@
  "sent": {
   "evening:2026-12-03": "2026-12-03T16:52:21.551460-06:00",
   "evening:2026-12-04": "2026-12-04T16:52:20.503028-06:00",
-  "hourly:2026-12-03T14": "2026-12-03T14:22:34.185595-06:00",
   "hourly:2026-12-03T15": "2026-12-03T15:22:23.123234-06:00",
   "hourly:2026-12-04T08": "2026-12-04T08:22:28.349165-06:00",
   "hourly:2026-12-04T09": "2026-12-04T09:22:34.263928-06:00",
