@@ -8,6 +8,15 @@
    "theme": "Fed & rates",
    "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It.",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPanY1U0JRWE1DLXo0blF5T2FlbU1jSmZMM0h3RHE3R1ZaeVBORWZUOGZuNm4zc0VvbmpqQmhRdnlhTk9STEVubWpqWDc4WWVUNlpoVmRSVWNOd0dlMF82ZWRSYzdwMWJraDdUUHpnclVVenFUY3g5bGZDczk5c3BIQkR4bElraTBFUThhU3VzVkVlUE4xY1NYcDFFT2Rmd1NEeHV2X29kcFduaE9XNlRwOWtKS3JpWTdhN3F6WFdB?oc=5"
+  },
+  {
+   "n": 2,
+   "score": 5.5,
+   "source": "Bloomberg",
+   "t": "2026-12-06T12:22:19.813292-06:00",
+   "theme": "Fed & rates",
+   "title": "Trump Demands Fed Make \u2018Giant\u2019 Rate Cut Ahead of Expected Hike",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5"
   }
  ],
  "feeds_seen": {
@@ -66,6 +75,23 @@
     "through"
    ],
    "2026-12-05T12:52:18.596752-06:00"
+  ],
+  [
+   [
+    "ahead",
+    "before",
+    "cut",
+    "days",
+    "demands",
+    "expected",
+    "fed",
+    "giant",
+    "hike",
+    "make",
+    "rate",
+    "trump"
+   ],
+   "2026-12-06T12:22:19.813292-06:00"
   ]
  ],
  "seen": {
@@ -390,6 +416,7 @@
   "d36b7a5725a1112a": "2026-12-03T16:52:21.551460-06:00",
   "d401d04e8aff7b55": "2026-12-03T12:22:20.258234-06:00",
   "d579f91e2793949f": "2026-12-04T10:22:20.138822-06:00",
+  "d6ec69c58b7eb08b": "2026-12-06T12:22:19.813292-06:00",
   "d7ddcdc7ee1eff3b": "2026-12-03T13:22:25.831669-06:00",
   "d7fa4d1faed12a0e": "2026-12-04T07:22:21.901972-06:00",
   "d83654ae6542a0cb": "2026-12-03T15:22:23.123234-06:00",
