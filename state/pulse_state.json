@@ -35,6 +35,15 @@
    "theme": "Fed & rates",
    "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLXdnbnlTQ3hnc1cyV2FQTTdibVR0V0V0REt4aFRIMlI4V0huYTRDOFFXXzBfcURpS2pBTjlQX1RRRnAxS005T3Y2Mk95MGpWeFZOUTNzX3NvZ0pOMmpId1pmUWtKOE12UlA4cnBFWUNqbURNTC1YanlaY016U1BOOERvOVhmMnlZa1NOWExuVGhDM0dfWEE?oc=5"
+  },
+  {
+   "n": 2,
+   "score": 4.5,
+   "source": "WSJ",
+   "t": "2026-12-07T05:52:28.052198-06:00",
+   "theme": "Oil & energy",
+   "title": "Oil Prices Rebound as Fresh Attacks Renew Middle East Supply Concerns",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd2N2NFV5UGJxTU9ka1ByWGc5Q0hVLTJsdF8wQ3B4UVp6M3Bwc0VWT0VlTmtJZWJSdWhOVi1VNzZabWFZSEJ1ZnpaSU9zQkQ2Zm5tTnN4LXVRaExkUVpoSE4yaXVKNlpGTndhX0hqMklaM1F6dlEzSkpuX2FiN1hoR0Y0Q0ZfWDMtUnRwSi1PTVNtekRDY1RzUUUzbDNHQnJUSnVMYVVQMkNWYzJSTDl3UGFTRTZYbzZiZlE?oc=5"
   }
  ],
  "feeds_seen": {
@@ -141,6 +150,25 @@
     "stock"
    ],
    "2026-12-06T20:22:17.146126-06:00"
+  ],
+  [
+   [
+    "attacks",
+    "concerns",
+    "east",
+    "focus",
+    "fresh",
+    "middle",
+    "oil",
+    "prices",
+    "rebound",
+    "remain",
+    "renew",
+    "rise",
+    "supply",
+    "tanker"
+   ],
+   "2026-12-07T05:52:28.052198-06:00"
   ]
  ],
  "seen": {
@@ -391,6 +419,7 @@
   "d262e28f36cecaeb": "2026-12-04T07:22:21.901972-06:00",
   "d2768afae9fe6d6b": "2026-12-04T09:22:34.263928-06:00",
   "d2d1e5e40bb93b1e": "2026-12-04T07:22:21.901972-06:00",
+  "d3801ed99908566f": "2026-12-07T05:52:28.052198-06:00",
   "d579f91e2793949f": "2026-12-04T10:22:20.138822-06:00",
   "d6ec69c58b7eb08b": "2026-12-06T12:22:19.813292-06:00",
   "d7fa4d1faed12a0e": "2026-12-04T07:22:21.901972-06:00",
