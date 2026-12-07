@@ -26,6 +26,15 @@
    "theme": "Fed & rates",
    "title": "Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5"
+  },
+  {
+   "n": 2,
+   "score": 5.5,
+   "source": "Yahoo Finance",
+   "t": "2026-12-06T20:22:17.146126-06:00",
+   "theme": "Fed & rates",
+   "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLXdnbnlTQ3hnc1cyV2FQTTdibVR0V0V0REt4aFRIMlI4V0huYTRDOFFXXzBfcURpS2pBTjlQX1RRRnAxS005T3Y2Mk95MGpWeFZOUTNzX3NvZ0pOMmpId1pmUWtKOE12UlA4cnBFWUNqbURNTC1YanlaY016U1BOOERvOVhmMnlZa1NOWExuVGhDM0dfWEE?oc=5"
   }
  ],
  "feeds_seen": {
@@ -134,6 +143,21 @@
     "trump"
    ],
    "2026-12-06T17:52:17.350789-06:00"
+  ],
+  [
+   [
+    "fed",
+    "focus",
+    "futures",
+    "hike",
+    "index",
+    "nvidia",
+    "rate",
+    "relief",
+    "rise",
+    "stock"
+   ],
+   "2026-12-06T20:22:17.146126-06:00"
   ]
  ],
  "seen": {
@@ -235,6 +259,7 @@
   "53af9c4892b49434": "2026-12-04T09:22:34.263928-06:00",
   "53d4c093f0c0180e": "2026-12-04T07:22:21.901972-06:00",
   "55213e89f623cd18": "2026-12-04T10:22:20.138822-06:00",
+  "557d6526a044d26c": "2026-12-06T20:22:17.146126-06:00",
   "56352902421c7f5b": "2026-12-04T08:22:28.349165-06:00",
   "579ba8115aa153d7": "2026-12-04T12:22:20.939621-06:00",
   "58ef90fda147984b": "2026-12-04T10:22:20.138822-06:00",
