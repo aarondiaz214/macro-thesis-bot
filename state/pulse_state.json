@@ -6,15 +6,6 @@
    "source": "Bloomberg",
    "t": "2026-12-08T16:52:19.762546-06:00",
    "theme": "Inflation & jobs",
-   "title": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNTNraHA2MW5YT1YzeEJZUFk2QTAwYklXMnhSR09nTi1wTnRYbUEzZktUdkp2ZnlMcG5iX0N1Vzh5VjlPTkRYc2FRWlNXRnhXZzdWbzJpdndxQjNmbDdVbFZSV28xLS1EcFVxUk5qbGRNZkY4WVlGSGZMRmhZM25MVWhxaHpBVGR0dVBRSUJJVTNnQ1l4R2k5cU5feUhucXd3S1plUGkwVjJaMUdHM2FmUA?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 3.0,
-   "source": "Bloomberg",
-   "t": "2026-12-08T16:52:19.762546-06:00",
-   "theme": "Inflation & jobs",
    "title": "Two Unwelcome Numbers Are Haunting Australia\u2019s Economy Despite RBA\u2019s Rate Hold",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDdzVTJIX21hSlJIQkczNVFBMnhHZU1OaFFHTmRERTQ5ckRQVktqV21WdVBsXzh3dVkyV0xpeE9xZkx5VlROMy1QRDVYWHRNczg1WU9QaGVSc2I4VnV6NUdUVENOYVZ2MFpmYW9OaGJTZUJyUFAtRHpZQjZlYm42aF81NW80REluMVBqMWhoT0g4T0tjeDJRdG4zR0t6NFEtcnViaUdjd01MQUE3Q09YaXg0aWswZnR2eWw0bjNMOU8xbEZrN0VIc2E0aXU?oc=5"
   },
@@ -2699,6 +2690,15 @@
    "theme": "Markets",
    "title": "Micron\u2019s stock is bouncing back from a bruising selloff",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPXzFwZW1lQWgyNXVZcTd1N0hTSnJKdU5zSkU4Y0duQlZ6dGExOFZZd3QyUUVfNnExcVYwOGxkM0J4aXQ0ZzRoOExrUXJHdVlsdVVwbDhBM0U1aWVMZlRxTnptNkJGOHM0dDB2WG54Y2pWaDdSbXVxWV9IVEJCNDk0YkpDLVd1ZzRGQ0hwR2I1SmdwUm02c3dfQ2d3bmRhZw?oc=5"
+  },
+  {
+   "n": 2,
+   "score": 4.5,
+   "source": "Reuters",
+   "t": "2026-12-09T15:52:34.758589-06:00",
+   "theme": "Markets",
+   "title": "S&P 500 finishes about flat after Fed raises rates, flags more hikes",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5"
   }
  ],
  "feeds_seen": {
@@ -10510,6 +10510,21 @@
     "stock"
    ],
    "2026-12-09T15:22:20.505702-06:00"
+  ],
+  [
+   [
+    "500",
+    "about",
+    "fed",
+    "finishes",
+    "flags",
+    "flat",
+    "hikes",
+    "near",
+    "raises",
+    "rates"
+   ],
+   "2026-12-09T15:52:34.758589-06:00"
   ]
  ],
  "seen": {
@@ -11107,6 +11122,7 @@
   "a7b731edbd4234b3": "2026-12-09T10:22:22.722151-06:00",
   "a7ef5fcc42f303b6": "2026-12-07T16:52:19.854976-06:00",
   "a80d18a69084cd4f": "2026-12-07T08:22:15.915762-06:00",
+  "a82ade6e7caf2aec": "2026-12-09T15:52:34.758589-06:00",
   "a8eceb6d3067cb15": "2026-12-08T07:22:19.060457-06:00",
   "a95875c1c96b87d7": "2026-12-09T13:22:19.027018-06:00",
   "a994685e32e1fe4a": "2026-12-09T07:22:21.090240-06:00",
