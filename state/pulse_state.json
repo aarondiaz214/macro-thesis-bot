@@ -3,15 +3,6 @@
   {
    "n": 1,
    "score": 3.0,
-   "source": "NPR",
-   "t": "2026-12-09T07:22:21.090240-06:00",
-   "theme": "Fed & rates",
-   "title": "Federal Reserve expected to raise interest rates",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmFnb05GNG8xMl92MTN6amUwdjVqRTVkaFZhOGViMDBvMlBzemdONkpESGQwYkZYSTlVWlRDYkxDcDFXTUcyaHU1cnl4eFlYWG1jel9Ra0tyNlpIRl9DQUhTUW93WENWZVJkdmFOcEhYc1lzdERhOTBXUVFNSnA3dU5VODlKN0owam5JZmk0azNrNFluYjNsTw?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 3.0,
    "source": "CNBC",
    "t": "2026-12-09T07:22:21.090240-06:00",
    "theme": "Fed & rates",
@@ -2699,6 +2690,15 @@
    "theme": "Markets",
    "title": "Alleged Spy for China Is Arrested in Australia",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYUkxbm5wcUZPYkRMS2RXNDNzOXlGNUZGckpXajhNUy0zUzg3UGoyWHRMM29BNDctemNMeUNFbGttOWhZdXNRQW56aTc4VG1OMVFvNWg5Xy0zd1k1QjlIeUg4bHpma0huLXY1ZF9LSmN4RmRuVnFDLTl0a21nZ0l6Y0ttWXYwVnlpcFFwRkZ3OXI?oc=5"
+  },
+  {
+   "n": 2,
+   "score": 5.5,
+   "source": "Reuters",
+   "t": "2026-12-10T05:52:19.260988-06:00",
+   "theme": "Fed & rates",
+   "title": "Fed rate hike exposes Trump's dimming influence over US central bank",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFJ1MTFhZ3ZjeS1QbEwtZktRMWRGMWxXdy1BcGtfQ0ZfLVhPRVYydlQxRWhlWUpQQjU5VVVxY1hncnZRcXVzcUdaSHhvdnhBUk8xZ0oxdHhjb1FxYThXWExKRWE3dnJackZTZlpqaDhUeVhfdXYwWTlENGZKb25GNFBZRUdyYkdSTGZibnFIN0RUcGpsS05mVnFIZWo5aFlGd29fNDZ3S01aLWFlcFVINml3?oc=5"
   }
  ],
  "feeds_seen": {
@@ -7231,6 +7231,20 @@
     "spy"
    ],
    "2026-12-09T16:52:19.173735-06:00"
+  ],
+  [
+   [
+    "bank",
+    "central",
+    "dimming",
+    "exposes",
+    "fed",
+    "hike",
+    "influence",
+    "rate",
+    "trump"
+   ],
+   "2026-12-10T05:52:19.260988-06:00"
   ]
  ],
  "seen": {
@@ -7662,6 +7676,7 @@
   "737bc88d181f56bb": "2026-12-07T07:22:28.681947-06:00",
   "73cb0bd026196cc1": "2026-12-07T08:22:15.915762-06:00",
   "74075227d2bb4c3b": "2026-12-08T16:52:19.762546-06:00",
+  "7407869f01d5c3f7": "2026-12-10T05:52:19.260988-06:00",
   "740cf8bc216b7032": "2026-12-09T07:22:21.090240-06:00",
   "742675ec88340182": "2026-12-09T16:52:19.173735-06:00",
   "742886efba7a7bb6": "2026-12-07T09:22:20.349026-06:00",
