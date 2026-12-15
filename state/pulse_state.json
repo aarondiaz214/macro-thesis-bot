@@ -6,15 +6,6 @@
    "source": "Reuters",
    "t": "2026-12-14T07:22:31.846526-06:00",
    "theme": "War & geopolitics",
-   "title": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNnhzaHM2U040S29EWTc3NzdSb3lGampYNEpCLTdsOFBYM0VNSF83RU55TGNETXpMUDJFa0VVTEppWVRQM1hFR0ZvMk13a21UbTFnMi1pNElROW55SkNoQjdodlJ5V0hUc3NvcG9ZZVIzTVFJRVduTEdvZy1PczUxY1Y1Sy0wdUoyRDBEZzBicElBYXRwanZCblplc3NFUTNBOXZZcWVkMmIzR1VwUVNLNUVrSFRHcjgtb3VHd1ZONFkyNHJOaEt3?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 4.5,
-   "source": "Reuters",
-   "t": "2026-12-14T07:22:31.846526-06:00",
-   "theme": "War & geopolitics",
    "title": "Russia says it will observe Ukraine ceasefire for western Christmas on December 24-25",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5"
   },
@@ -2699,6 +2690,15 @@
    "theme": "Markets",
    "title": "3 Things Long-Term Investors Should Watch After Liquidity Services' Earnings",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTDExU240c2pEX0ljNWVZOUVlZm9qd3VXUWw2VWFVYzlFWTBxZWEtaUM1YU5PR29pR3dHTnhfOXVkN1F0TmNfdmNWYTZQUUItNjF2ZkNRcy1nMjl6ZDlHRlEwclZCTzVVQVFtelk1cE54bTlXbXFiWkdYY3VzeU5SMlNuVlNjWk5kRlNxeTdjdzVYVkJpai1nYVlDalYwazk1UGRNcXYxWlhVazQ?oc=5"
+  },
+  {
+   "n": 2,
+   "score": 5.5,
+   "source": "Nasdaq",
+   "t": "2026-12-15T05:52:20.957840-06:00",
+   "theme": "Fed & rates",
+   "title": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed.",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT1pPcnBiRE9KM3VheG1KQ3Y4Z0NBRmtiTlBSckloVmYxR08xTktuSzJ0Yno3YkNVbUpUZEptbDJNYTVUSFEzMUttcDlxN05ScTFVekZkYWxyUno2b3FnRVptSE90S25NUDdFaUVpV2FkcmtaeTd3aHRDaVNqVXdMVmdYZEhXZ19zZHlMMURBbnpYQ1d3Q29V?oc=5"
   }
  ],
  "feeds_seen": {
@@ -6954,6 +6954,19 @@
     "watch"
    ],
    "2026-12-14T16:52:21.397039-06:00"
+  ],
+  [
+   [
+    "beyond",
+    "bitcoin",
+    "buy",
+    "fed",
+    "hike",
+    "history",
+    "look",
+    "rate"
+   ],
+   "2026-12-15T05:52:20.957840-06:00"
   ]
  ],
  "seen": {
@@ -7249,6 +7262,7 @@
   "f197b93174faf120": "2026-12-14T07:22:31.846526-06:00",
   "f20bf0c403d5a7a8": "2026-12-14T10:22:19.521736-06:00",
   "f2749e026bed9f44": "2026-12-14T15:22:24.961087-06:00",
+  "f2ca85bbf435f7f8": "2026-12-15T05:52:20.957840-06:00",
   "f2cf740bf08c1351": "2026-12-14T07:22:31.846526-06:00",
   "f2ea45109ec708fd": "2026-12-14T07:22:31.846526-06:00",
   "f46229eaab5f98cb": "2026-12-14T09:22:20.430162-06:00",
