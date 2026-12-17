@@ -6,15 +6,6 @@
    "source": "WSJ",
    "t": "2026-12-15T16:52:18.728904-06:00",
    "theme": "Inflation & jobs",
-   "title": "Dow Drifts Into Red Amid Inflation Fears While Oracle Stock Jumps | Markets P.M. for Dec. 15",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTGlXVXNSLWR4T1p2UXJ5dzJyaVV2MXAtSlVYU3F2UHBRSVA0Wl81OWY2anJkMVZZY1Y5dE1SdkxkNkk1OTRkcS1lNmZrUmNyZmMydXBUVmNWNklMaFRHTFRYS0ZwUXlVT1ZiQ25VNE5Oa282eDdyeURQY0tCNUtlUFVxQTZhbHRaR2RjLQ?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 3.0,
-   "source": "WSJ",
-   "t": "2026-12-15T16:52:18.728904-06:00",
-   "theme": "Inflation & jobs",
    "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRVB2dGJMVzNrdUpJeC1FWEJBMmN0S3FMbUZTcC1FWUl5aS12UUFuSWxuUGhaME13TVNvTm9FRUJ1bVRRQlF2WjNQYjJmYTNEQjJpeUhPc2ZxNmpnbnlEMG9HWk1OdjA4VUdJbWowWUdCcmxaQnZvMGJOQUdrMDJkeGdMX2l4OEJEWWZCUjVPQTJrYnhNaUdueVVrSjk0RFgxWWc?oc=5"
   },
@@ -2699,6 +2690,15 @@
    "theme": "Markets",
    "title": "Ellomay Capital Announces Results of 2026 Annual General Meeting of Shareholders",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ3hvMS1WSXdtNlJXdFZEOGVpeUNaSnBSUTAyenVnUWpOTUhoQWRxZ09KY0FQa0t4RE1idVVxMnI0R3RfS0hYYS1RWGl1MVNxRkNoeUdPOTNiV0FPdEtTWkloMHBocmlmSVNwXzdveU85bEExdDBNa1FnNTJaUXRDN2hhd1pad2M3bnBydmc5ZDMtUnRVcFBPR0dObmdMQkVGUGxwVUdGZzdjZw?oc=5"
+  },
+  {
+   "n": 2,
+   "score": 5.5,
+   "source": "Reuters",
+   "t": "2026-12-16T21:22:18.232531-06:00",
+   "theme": "War & geopolitics",
+   "title": "US Air Force puts Sentinel nuclear missile cost at up to $185 billion",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2pyaDZqbWQ4OGpobUs0UlhVX1ZmZmtmM0FBQWZmZGpJQTM3d1dRSW5MMkxiaFBLS2tQX01lVnRhSVY2anN2Vi1NNlNKU1pEYi14ZXpxU1Babk9DdHFOMWZLMjIxeGRLci03aWlrTjhnckxYb1hKRnBmU2xxdFpLaUtaa3l4eThLTmU1LTFhTFdqYmpzbHBwdjBoV2tKbEp2OFVEcThhemNVSGRxRV9OMGhfczZBcjlVMEpxcDJHbkZWVTQ?oc=5"
   }
  ],
  "feeds_seen": {
@@ -8369,6 +8369,23 @@
     "shareholders"
    ],
    "2026-12-16T16:52:27.110922-06:00"
+  ],
+  [
+   [
+    "185",
+    "air",
+    "armed",
+    "billion",
+    "cost",
+    "doubled",
+    "force",
+    "has",
+    "missile",
+    "nuclear",
+    "puts",
+    "sentinel"
+   ],
+   "2026-12-16T21:22:18.232531-06:00"
   ]
  ],
  "seen": {
@@ -8510,6 +8527,7 @@
   "29c86b2396248414": "2026-12-16T07:22:20.866925-06:00",
   "29d2f1ec9fbb32c4": "2026-12-14T10:22:19.521736-06:00",
   "2a0b2a8c8df77d12": "2026-12-14T10:22:19.521736-06:00",
+  "2a206a1eb97ee66c": "2026-12-16T21:22:18.232531-06:00",
   "2b248ea87b842df5": "2026-12-16T07:22:20.866925-06:00",
   "2b82407e4f1ef399": "2026-12-15T08:22:18.996284-06:00",
   "2b8393164e8dae03": "2026-12-16T07:22:20.866925-06:00",
