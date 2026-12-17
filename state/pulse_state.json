@@ -2,150 +2,6 @@
  "day_log": [
   {
    "n": 1,
-   "score": 2.0,
-   "source": "Yahoo Finance",
-   "t": "2026-12-16T09:22:18.727986-06:00",
-   "theme": "Oil & energy",
-   "title": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYU1WN0wxSGhsdDI1eUo2Y0ZPTE16emVZWG5zZ3R0MVo1N0twYkQ2NDExLURhN3BHLWRwZGdLSFJ0SFdEb1JVMXdBOFpEaWVtc3AxbER1Ylh3VWhGOGFocVkzcEhlSUY2bjFPdmlyLV9qZ1JTTl9ma2hPd0MtV1I1MHBUMF9PdFE4R3BTSGR3Y0E?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Reuters",
-   "t": "2026-12-16T09:22:18.727986-06:00",
-   "theme": "Oil & energy",
-   "title": "Lower gasoline prices curb US retail sales in November, but other spending strong",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "NBC News",
-   "t": "2026-12-16T09:22:18.727986-06:00",
-   "theme": "Tech, AI & chips",
-   "title": "Stolen Nvidia chips worth $200 million recovered from trailers in California",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXF5WThFMkZHUG5mSS1YcHlSU3kxVnlWWVFTWDAtTlZTZEtIYnZDTWQ0bmh3X1lMekFyTUp0LVhZNnFubFZUUUJFMmRqaW9hUndTbVVUMjhwZm4xVUxwWmZLck5Pb1p1MGtxdHNHaUNlTXR3TUJMMnZtd3ZpaElxaHZ4UFJQbzQ1cUNvU1BmRjhRWTlIc2JZVHplX2EzR3Y3LXB3b3ZwaWJ5QmUxaUE?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-16T09:22:18.727986-06:00",
-   "theme": "Tech, AI & chips",
-   "title": "Nvidia Stock Is Down 33% in 2026. Is It a Buy Before the New Year?",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0MnJmOUx5SC1EenZhcDVLTVFpNTJEclJFUGxlZkhnS2xZNFRZT3lQS2JnOU1NRlRHbE5WR2VRcUVSQkdnNmxfMkdGVFZyRERWZk14OHV3aGJ3VVNySmdxcm5YbTllSklXYVAyOF92alpwRnhCd210VDVMN2NBQQ?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Seeking Alpha",
-   "t": "2026-12-16T09:22:18.727986-06:00",
-   "theme": "Tech, AI & chips",
-   "title": "China, US agree to cooperate in semiconductor sector, Xinhua reports; chip stocks rally (NVDA)",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaWFvbU5QRmNLaENjLWw1ZFdNb1VFRHhDb0w0TVJHLWUyZElxV3RyTGpWRXdwUklLRzR3U01IZ1dnMWpkcmFJZ0Z5MmRxeWlBZk9SSWw3M3A3RHJXNTF4SnFyX0RNZlo4b2ZXLXJjczBYdWhMby16Wnh2ODZUZGx6X0ExV1BQbXdOVmRHem5HdW5PenpfQ1hFN1hHVW8zZkJ6RXBwSVE4MzYwdC1FY2VuRFZWMHVEUXBUX3J5d1dxNA?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Fortune",
-   "t": "2026-12-16T09:22:18.727986-06:00",
-   "theme": "Tech, AI & chips",
-   "title": "Nvidia\u2019s Huang confesses to more affairs despite security clearances",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdG90MEVqZmRNY1ZWSnQ1d2dXckRURzd2SXVpSnZKeGNYQkxxYlEtU2hhdHphOEQ5UHYteUdaeVh1dlBKOFdOZGl4azhzOWVON0wweG1aMUJhSm9EVFN0dVhCcDgycThZcllFNV9ZdGtpcnNPUk9DeHEyelpmUDRRc2d1d3A1elFaLTJaeFltbzRNZTctVFl6amM5T0E?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Yahoo Finance",
-   "t": "2026-12-16T09:22:18.727986-06:00",
-   "theme": "Markets",
-   "title": "Wall Street Futures Point Higher as Investors Assess Inflation and Interest Rate Outlook: Dow Jones, S&P, Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVhLM0haZFBscUdrOVJoMUJqeE5xYzFMQ2JPUXJ1d1hrZmJnWlNRaEpadWh6azdiSnN1TXYwVU5pMFh6MkpOaTVNMS02YjBERmRGcXhCVTdMMVczQUtFb00tZkNFejVHQWZOT1hWNExjTWMwV3EweUdFaTRpMXRRVllWN3VIWUJudE1FZGdfMWpmQnFGblB0Z0tPMURaZw?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "WSJ",
-   "t": "2026-12-16T09:22:18.727986-06:00",
-   "theme": "Markets",
-   "title": "Volkswagen Approves New Audi Plant in U.S.",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzJpV25NLU45SlJGR05xQWtWbzQ4bnR6UEl1LXdqbGswOHZIV29hRHJQbU1wSTFNSXhNTk94SWNFdWRDcmVYcmx5ZE5wN1Y0b01WNmMzOVozS0RkQUNOVjJEc2E4Uks0Y1JmejJjQW9YVXAxa2lKWG1MZkNaeFVlR3ZKUURXUzBDcUdlYjN3?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Yahoo Finance",
-   "t": "2026-12-16T09:22:18.727986-06:00",
-   "theme": "Markets",
-   "title": "Nasdaq Composite Today: What Investors Need to Know Before the Opening Bell",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYjhlZUUyYWpTcWs1ZEotZWRSamxKTE9BZXYyc19NMzc1MkxfOFBQd05wOHVmUURKVnpTd0FOZ1k2dVU0OW1LNmFsTUNMWHNXZXV4SnhsMEh0U0Q4VDlCWHhlMzdkYTJEbEc0M05kQUxsLUtxcUJkam1iUGQ1bUhDZkptdjlSTlVwZWpnMkYxVE5fTjgzeko4cDd4SnpORTFaNnJKbA?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-16T09:22:18.727986-06:00",
-   "theme": "Markets",
-   "title": "Disc Medicine, Inc. Form 8-K: December 16, 2026",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOEt0RWtjNTVpWVhYcEdTZUFsVHZSU2xWc0N1SUd4SDdkRHp0LTkwekNRQmVkdEg2SmdHX3Znck9iMWlfZ2pud3R6RUhUNzVDSjhyNEoxM2V1WU5DMFBBTlItMTVWbUt1a2RtT0RvdWVsOU1KYURxZmVXSlFfTXdjRw?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Yahoo Finance",
-   "t": "2026-12-16T09:22:18.727986-06:00",
-   "theme": "Markets",
-   "title": "S&P 500 to Rise More Than 10% in 2027? ETFs in Focus",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeU5PczFNX0FEY0VqSnY0MFhmai04cjN0cmNXU1cyRG5IeWRTVXIxZHNScjNtNUNucGZoQ012elhUYlFQTWVhNGoyb1hkZUthXzI5TWlYemJTT0FuMmlFLV9yeHUwU2R3cVdXcHNxejBjcGYtTHZnblh0T1ZScTIybVVIem9Nc2M1VkdJ?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Business Insider",
-   "t": "2026-12-16T09:22:18.727986-06:00",
-   "theme": "Markets",
-   "title": "The S&P 500 is desperately clinging to 2026 gains after the latest wave of AI fears crushed the bull rally",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXRXdGF5Yld2T0p0emEwOW9sS2REdGlZQjhjODBlblhnS1dGR1g3aHp2MVoyRVN2eEYtTWxnalBHaFhyY2xtVVI4Z2RxWEU0aV9lc2lvSHNHY1Vyd1FKYmZHaE54dVRTLTk5Q2E5UDZQNGExQWNyVzRlM2ZwWHhuNEtqNUdFZm1reEhWamFXeTJ3eDJtQUl0dlpaRlVmcmVXMlJUUVh3?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Bloomberg",
-   "t": "2026-12-16T09:22:18.727986-06:00",
-   "theme": "Markets",
-   "title": "After Six Years of Bond Losses, 5% Yields Lure Wall Street Back",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHJUamVjbU85ZDZRSHhoeXo3VTFLdWZrMHBvdkV1WWFsTHRwMEZFY3JzVndsNjdUNUFlQXJ1c0l0NFRaMGJtMGVuWnFjR3d2SDN4bjdPNmlGRlI1M2RZVE9IZXBwc09wUFN0OVV2VGhpbWlQY2haaE5CSkFPTFVEXzBZQzd2bmpiRVZOY3VrZFd1U3EwMGxOUUlQQk5ZQ0xYU3FHZlJkZkdvb3hwWURrXzVR?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 4.5,
-   "source": "Barron's",
-   "t": "2026-12-16T10:22:20.214857-06:00",
-   "theme": "Fed & rates",
-   "title": "November Retail Sales Hold Up, Clearing Path for January Interest Rate Hike",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR3JrWGJxZ1Y0d29jUm9Db2xBN1poMk43Z054NHFoM3JFaHZ5RHRzMlhKRWw3eGY4ZzJUNHQ1Nm80MVlFUGdwZm5DNUthZ2ttZ1FnSlRSY2JyUUk0VmhEeVcwUE1KUGxxMFlCb0dfQUpGMUVyRnBkNU01VkZ5eDAyZnhUZXlRYVhHSnc?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 4.5,
-   "source": "Investing.com",
-   "t": "2026-12-16T10:22:20.214857-06:00",
-   "theme": "Fed & rates",
-   "title": "Fed\u2019s Bowman backs last rate hike, won\u2019t commit to future cuts",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT2ZkNS1CNW5mOGdqNTZEQ2diamZMZkIwSUh0a2NvdDI3SXJnQklVdjBDNjFYdkI2OXZvbkNVMDlPU3pFaTAtT3h3WW04MUZ0MnloY29QQTZ2VzFJU3JFalZmcGxjWS1jbTBQVGVYd0dDVkhYZE9sajR3S0F1NEJMSGZPREF0LWRMVm93ZjFfTkwtS2gybEstaUt5RUUxTzBJc0E0M2tVTTFuWUpfR3N6RA?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 3.5,
-   "source": "Nasdaq",
-   "t": "2026-12-16T10:22:20.214857-06:00",
-   "theme": "Oil & energy",
-   "title": "U.S. Crude Oil Inventories Unexpectedly Fall By 2.1 Million Barrels",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzV5eHVTSG5vRVhxRE5HZUVtSzh1WFJ5bkZZQnAxcUczRGVKVVZkWmNUdGVkMzVrTmRiWmJpaXVlcTRVWk9oS3FzWEpLM1J2cm5jbkdRX3pJTGNpbGM0SVhneHI1b0dGYmFFM0J6WmF5TWZLOGZCbTc0QzNQNm84enB1ZVQ3akNTV1RTRmZoLXI3LWdpbTFQZQ?oc=5"
-  },
-  {
-   "n": 1,
    "score": 3.5,
    "source": "Seeking Alpha",
    "t": "2026-12-16T10:22:20.214857-06:00",
@@ -2699,6 +2555,150 @@
    "theme": "Markets",
    "title": "Battered Broadcom Stock Looks Like a Buy on Custom Chip Boom",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUXFwcEZoM08wMDROa0lpRE8wLUNlQ2lGQ0VSLTZkTVNkUElEc2dfekJfaVl2a0pCRWMyNGlWUVZ4WGg4QllDSU5zakExRkY2TUEzSUZMbk95TUFTcGpqMU9yNXNDSGNLajlsd2RTQy1mNzNySEpacnZVLUgyTGs2UXNwcWxkUEgtQXc?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 3.5,
+   "source": "Reuters",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Tariffs & trade",
+   "title": "WTO panel to examine additional US tariffs on Brazilian goods",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaU96QjBKcGsxMm9IN0RheGMzUS1lUHV2dHkyRUdpS1dvNnhXQ2J0aDRMUHdJZjhHNVU0ZWV4bV95c2xZUUNkMTVHYW5jZ2M5RU1LSmFmN1VNczFfbGpET0Z6V2FQTU1YeDJQZHljejZWbktZRVJYOFgwNjFwM3JXVHBXQ2ZrNHcxSTVseFNxLW5hTzBDTzVUcmZYRXk1TC04Q0FIMVBmZFlxdw?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 3.0,
+   "source": "Axios",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Fed & rates",
+   "title": "The U.S. and Europe might face different interest rate paths in 2027",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQQ2pHWEhxallpbF9aU0wtZUNPSVpBcFJYR2pwckt6ckRyMlpYYVdGRUVWelpUbTFzVW1sNWRiSk9mVUp0MXZKa2pSNnNiY05sMkx5eXlMTFpiS3dNaFhYYlFoOElBNjNKLWFLelF6RGlsVTA?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 3.0,
+   "source": "Financial Times",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Fed & rates",
+   "title": "ECB raises interest rates a quarter point to 2.75%",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWhmb1o5M3dHcnVld3JhWEdLQUYtUkhPUVFJMTlPTU54SjBTd0xwME44WWE2SlExVGQzdDMtdkxrWjUzNW02ZjFFdEhyOG85MTZYbUViZGlPSTJMZWl1N1FmMUhSMTBzRTVwY2RmMG5pVy1lXzJtZlVYeTBocUhDNkFOV00?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 3.0,
+   "source": "Axios",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Inflation & jobs",
+   "title": "The 2027 inflation reacceleration risk",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4dmpqVVAyTlFrUVdJaXpKcjJ5cnRRY1NYOE0zUmdlR3VGeGxQWGY3STk2cFlHYzBDTzZlMElVMGlyNTZWc1N5UkxIZUNXSzVTbzdCYzRRRS1BNHQ0aDZxeW9fZDNaUXQ1ZkxIS0UwX3NzVlBBdnVZVy1aeWdmQQ?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 2.0,
+   "source": "Yahoo Finance",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Tech, AI & chips",
+   "title": "Nvidia stock jumps 10% as investors eye Lutnick hearing, Micron earnings",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 2.0,
+   "source": "Barron's",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Tech, AI & chips",
+   "title": "Howard Lutnick Is Moving More Stocks Than Just Nvidia",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTBQUjMxTEJsYndDNGFIZUdabFZNRjI4eDY2MGtueUVITi1Tb2x3TEtMbUZ4alNkbUI4YklveFBUdW40SGZIUm9oTEp3bXc2aFZxUHh4VmdoN2RlR0IzWnFNX0hZSmJ0aWZLU0ttUEdfX2JkX1ltV1pxaE5NRUFucVNNd0dONHhnM09jUHlqeVg?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 2.0,
+   "source": "Yahoo Finance",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Markets",
+   "title": "Stock Market News for Dec 17, 2026",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOENtd0FGaTF4NUVVWnVSaEo4a2RzaTRyRzBISFk0QlhxT3Q0bk16bFNnaEc4aHByQTBHeGN6c2dXVU1wX1JuVzBhZTZvbkptb3N5ZjR4bjJGeE01d0pQODNtNllVWWtFOTY5dnhBbURhSWlIS2lMTnpQcHF3X01FaF9GSS1FQWRyejlpRVRUZ3BybFE?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 2.0,
+   "source": "Nasdaq",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Markets",
+   "title": "GM Joins the Nasdaq-100 on Monday. Here\u2019s Why I\u2019m Still Buying in 2027.",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjg3MnMtbDdwSi1ZWEVWbTNRRjY4cDdrZzV6clJ3YmJncjlOYzRHMldZVTdUWlVXZkpaY2tyUlF5MEFBRV9tSEFWRHo5MnE5NmRwakRYMDdrRzJyRXJfdXozOEFHTkdUb3hPQ2VGOGZWQWhVTGtjbVFkS0tJZVVaS0liQ2h6UXlJU056ZjNpMjRYZGs?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 2.0,
+   "source": "Nasdaq",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Markets",
+   "title": "The Smartest Vanguard ETF to Buy With $500 Before Year-End",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4temRmRzk4a3NxMERKRElhZC1MX1ZJa2o1TnFsTFdLem5zNXJoX2QwS2JPZTBaNTkxNVJOZkhrTGFjbjVub1BmREZOSzlmbl9nLUJlaXI4eEt0SnU0OUZUZGxpNTJaWl9UZElBT3otM0RTTEcyT2lpMWV3?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 2.0,
+   "source": "Nasdaq",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Markets",
+   "title": "Nvidia Stock Could Be Worth This Much If It Hits Wall Street's $725 Billion Revenue Forecast",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdnExaWNwXzBvbnpFVUItT0x4TXgwbUhqSVhWanMzQjJZRmxTUk5pQlR5QzhuMWY3N3VHLTFZSjZ2dnNWdFZQX0ZhMktpMnRkeWZkZS1icjlXaE9wdUtjdmZPbVR1dTNBYjJINlV5MDE5a2x6cEFiaGQyTGgwakJDU25iMDhWTjA1YU52OVhyUEw1dHBSaVBYSVFtWHlHZm9xYTJ6YXB5SlhxN1RndG9nVzVhZWRfQVVF?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 2.0,
+   "source": "Nasdaq",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Markets",
+   "title": "Stocks Rally on Strength in Chipmakers",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DZ280NG4wTzlONzl6VlN3RXZyRXV5NVJENVA0LWhCSHdSMk1DU2dZWHlWZ05xbm01WVZ0eEIxbXJmcTZ0dUlKZFhxbVgwaE9OR0NYU0RqX08wN3N5cElIUFFzdm9kTVhVNEFKNy01WkZFQQ?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 2.0,
+   "source": "Yahoo Finance",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Markets",
+   "title": "Wall Street Extends Tech Rally As All Three Index Futures Advance \u2014 MU, BB, RKLB, WULF Stocks In Focus",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEhkbGhGUnZRVHJNdEo0WkNDQW1FRVNuOWlteVAtNGk4b1VkWV9xcVZtUHprNE5ySWZHSlNCOXl0dHZVbk1lZzRkcy16TzdUM1FzS3lhVWxCTl8tZGpfTUc2bThKSEl4ZVhVUkFVYWFoMW9xZnBMX2xmNXprMThqc05scTVjNnI2M0JqT3VNQVAtY0hJRWNuTHBaOA?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 2.0,
+   "source": "Nasdaq",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Markets",
+   "title": "MicroVision Outlines Plan to Fund Full Year 2027 Operations",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS1UzNWU4R1BWOVVWazdGN05kTDFoY3hJa2puS0N0Y3pYblRhczAtaWZKNmIyOTZPV1N1YlQtMmVYWGQtQ1NQcC0tTXJRS1J5MDdlZDNlUlRGeG44azhzX0F5YVNmYmZSdFNyOFRBU0NsclJRamIzdjlES003Z2V0U3JMSkZBaFRJb1pkZUpxVF9oZw?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 2.0,
+   "source": "Nasdaq",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Markets",
+   "title": "SEALSQ Corp Announces $150.0 Million Registered Direct Offering",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUVNjTU1SdUJhVFYxYXd5cUJCWGwtZTU3RENaWDI5XzZ3QWRNTnA1Qk5SWTBvZTU3YjhXYlJOVGM5ZkdlT05GVTdPRVdUMVQ1eU1mUDNOQjViZ0FUOFlVMTJjekxYZUlpUk0wSUE4b0tQbHdkZkxxMWkyUFV1R1R2YWY4bWVTNnFTVFU4VkQ4NER1UDVKM0FaZg?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 2.0,
+   "source": "Nasdaq",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Markets",
+   "title": "Golub Capital BDC: 3 Key Takeaways for Long-Term Investors",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYUVhVzlFWm1ITmNENzBFRjJSUGpMMWpEby12a1BGbzFiRUptTkpNb1kyM0xxbnFKMmZTQVJTTnpmNG5BR1VDWnZkcUZuZUV4OFluNjk0SkRNVjNiM0VGTTlwSUpQTWlfNGhNOUFQUmxRUUVYV2kxa2JSZVBKM3ZKSG53ejZtcHQ5cWJkdkdB?oc=5"
+  },
+  {
+   "n": 1,
+   "score": 2.0,
+   "source": "Nasdaq",
+   "t": "2026-12-17T11:10:36.959056-06:00",
+   "theme": "Markets",
+   "title": "Why AST SpaceMobile Stock Just Popped",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QdnNPTHZrTTE3YUVXVk9PQ0Z0UVMzQmpxNTFpdXE2cmVZTmJqSWRzc0dFVnRZSk9pN3NqV3NCMEtfMHpkYjUyQm8xOElmQUxVRURvTU5GNE5lbkRfWFFIOEloQkp4OFFYNXFhUzQwR0k3RGI1VWVKR2lfSQ?oc=5"
   }
  ],
  "feeds_seen": {
@@ -8769,6 +8769,213 @@
     "stock"
    ],
    "2026-12-17T10:22:19.798594-06:00"
+  ],
+  [
+   [
+    "additional",
+    "brazilian",
+    "examine",
+    "goods",
+    "panel",
+    "tariffs",
+    "wto"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "2027",
+    "different",
+    "europe",
+    "face",
+    "interest",
+    "might",
+    "paths",
+    "rate"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "ecb",
+    "interest",
+    "point",
+    "quarter",
+    "raises",
+    "rates"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "2027",
+    "inflation",
+    "reacceleration",
+    "risk"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "chipmaker",
+    "earnings",
+    "eye",
+    "gain",
+    "hearing",
+    "investors",
+    "jumps",
+    "lutnick",
+    "micron",
+    "nvidia",
+    "other",
+    "stock",
+    "stocks"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "howard",
+    "just",
+    "lutnick",
+    "moving",
+    "nvidia",
+    "stocks"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "2026",
+    "dec",
+    "market",
+    "news",
+    "stock"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "100",
+    "2027",
+    "buying",
+    "here",
+    "joins",
+    "monday",
+    "nasdaq",
+    "still",
+    "why"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "500",
+    "before",
+    "buy",
+    "end",
+    "etf",
+    "smartest",
+    "vanguard",
+    "year"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "725",
+    "billion",
+    "forecast",
+    "hits",
+    "much",
+    "nvidia",
+    "revenue",
+    "stock",
+    "street",
+    "wall",
+    "worth"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "chipmakers",
+    "rally",
+    "stocks",
+    "strength"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "advance",
+    "all",
+    "extends",
+    "focus",
+    "futures",
+    "index",
+    "rally",
+    "rklb",
+    "stocks",
+    "street",
+    "tech",
+    "three",
+    "wall",
+    "wulf"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "2027",
+    "full",
+    "fund",
+    "microvision",
+    "operations",
+    "outlines",
+    "plan",
+    "year"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "150",
+    "announces",
+    "corp",
+    "direct",
+    "million",
+    "offering",
+    "registered",
+    "sealsq"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "bdc",
+    "capital",
+    "commercial",
+    "gladstone",
+    "golub",
+    "investors",
+    "key",
+    "long",
+    "takeaways",
+    "term"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
+  ],
+  [
+   [
+    "ast",
+    "just",
+    "popped",
+    "spacemobile",
+    "stock",
+    "why"
+   ],
+   "2026-12-17T11:10:36.959056-06:00"
   ]
  ],
  "seen": {
@@ -8783,6 +8990,7 @@
   "04992c54b7f275cd": "2026-12-15T07:22:22.421573-06:00",
   "04d9c7ca2efc9ff7": "2026-12-17T07:22:18.356319-06:00",
   "051e442f71bdb82a": "2026-12-17T07:22:18.356319-06:00",
+  "0520370aabc0abde": "2026-12-17T11:10:36.959056-06:00",
   "05642203c5b5d4aa": "2026-12-15T07:22:22.421573-06:00",
   "06f1031ecd8a3203": "2026-12-15T07:22:22.421573-06:00",
   "07011adda6e017df": "2026-12-17T08:22:28.686254-06:00",
@@ -8817,6 +9025,7 @@
   "0da3c41990d1db9f": "2026-12-17T08:22:28.686254-06:00",
   "0dcb59a4b7f445cd": "2026-12-14T11:22:19.280041-06:00",
   "0dfd239174065ee4": "2026-12-14T12:22:28.629352-06:00",
+  "0ef143cbec790c59": "2026-12-17T11:10:36.959056-06:00",
   "0f3b1ab5cf9c4698": "2026-12-17T07:22:18.356319-06:00",
   "0f8568204876dd78": "2026-12-14T12:22:28.629352-06:00",
   "0f99390193f7229f": "2026-12-17T07:22:18.356319-06:00",
@@ -8899,6 +9108,7 @@
   "2988f0c0ecf64e1c": "2026-12-16T10:22:20.214857-06:00",
   "29c86b2396248414": "2026-12-16T07:22:20.866925-06:00",
   "2a206a1eb97ee66c": "2026-12-16T21:22:18.232531-06:00",
+  "2a53e1c09a335c55": "2026-12-17T11:10:36.959056-06:00",
   "2a5a536b10f41e7d": "2026-12-17T10:22:19.798594-06:00",
   "2b248ea87b842df5": "2026-12-16T07:22:20.866925-06:00",
   "2b82407e4f1ef399": "2026-12-15T08:22:18.996284-06:00",
@@ -9040,6 +9250,7 @@
   "57f3c914ffa5cfb4": "2026-12-15T07:22:22.421573-06:00",
   "5807a06407d6b3a0": "2026-12-16T16:52:27.110922-06:00",
   "583437c13ea7bbe9": "2026-12-15T11:22:19.688088-06:00",
+  "584b140308c50a2f": "2026-12-17T11:10:36.959056-06:00",
   "5894023745a7e74e": "2026-12-16T07:22:20.866925-06:00",
   "5a11adc972d2f335": "2026-12-15T08:22:18.996284-06:00",
   "5a5de5fbd0210c49": "2026-12-14T11:22:19.280041-06:00",
@@ -9094,6 +9305,7 @@
   "6a8afb763167eb54": "2026-12-14T16:52:21.397039-06:00",
   "6a9cf62246262240": "2026-12-15T07:22:22.421573-06:00",
   "6ab55f70821906f3": "2026-12-14T16:52:21.397039-06:00",
+  "6b5250b9134f8685": "2026-12-17T11:10:36.959056-06:00",
   "6b71811c02f8d37e": "2026-12-14T16:52:21.397039-06:00",
   "6b92e1a157039ad7": "2026-12-17T07:22:18.356319-06:00",
   "6b9d6dacf8a878b8": "2026-12-17T07:22:18.356319-06:00",
@@ -9124,6 +9336,7 @@
   "72f5ae15f7c4416f": "2026-12-14T15:22:24.961087-06:00",
   "746978f66497e095": "2026-12-17T07:22:18.356319-06:00",
   "7480b5e5f5095b58": "2026-12-16T12:22:25.734419-06:00",
+  "74f373f70e7f48b4": "2026-12-17T11:10:36.959056-06:00",
   "750c2170a0c5ae80": "2026-12-16T11:22:19.535487-06:00",
   "762d74c8f1999c8e": "2026-12-17T08:22:28.686254-06:00",
   "769e19a267229674": "2026-12-16T07:22:20.866925-06:00",
@@ -9209,6 +9422,7 @@
   "8c7ea76c114c86a7": "2026-12-14T13:22:25.153561-06:00",
   "8cdf8e7a099e4747": "2026-12-16T07:22:20.866925-06:00",
   "8cfea890b9761c2a": "2026-12-16T07:22:20.866925-06:00",
+  "8d441608d4dda4c2": "2026-12-17T11:10:36.959056-06:00",
   "8dc5d2bbf4bcf8d3": "2026-12-14T12:22:28.629352-06:00",
   "8e0a91c07d76ab90": "2026-12-16T15:22:41.701184-06:00",
   "8ee28248be533ba0": "2026-12-16T07:22:20.866925-06:00",
@@ -9264,6 +9478,7 @@
   "9b7a9a1767b6e9f4": "2026-12-15T07:22:22.421573-06:00",
   "9c62c30c4c044dd0": "2026-12-15T11:22:19.688088-06:00",
   "9ce83d114da35892": "2026-12-16T15:22:41.701184-06:00",
+  "9d778a82ceb1bbdd": "2026-12-17T11:10:36.959056-06:00",
   "9e6374152d4b0bb9": "2026-12-16T07:22:20.866925-06:00",
   "9e94bc997f016fba": "2026-12-16T07:22:20.866925-06:00",
   "9ec4b9a556beef2d": "2026-12-17T07:22:18.356319-06:00",
@@ -9308,6 +9523,7 @@
   "aa09bd32cb4bc2c1": "2026-12-14T16:52:21.397039-06:00",
   "aad0dbbad38def7f": "2026-12-17T07:22:18.356319-06:00",
   "aae15094991da227": "2026-12-16T10:22:20.214857-06:00",
+  "ab594da8ad7c7be3": "2026-12-17T11:10:36.959056-06:00",
   "ab846570e64da68b": "2026-12-16T08:22:24.499601-06:00",
   "ab88db0517de7e1a": "2026-12-17T07:22:18.356319-06:00",
   "abcb5661c1377f8c": "2026-12-17T07:22:18.356319-06:00",
@@ -9342,6 +9558,7 @@
   "b4fc75d2734faa3e": "2026-12-14T16:52:21.397039-06:00",
   "b5465590f123e325": "2026-12-17T08:22:28.686254-06:00",
   "b5f74dd2d2ff91ce": "2026-12-16T08:22:24.499601-06:00",
+  "b63634245bf4b5f0": "2026-12-17T11:10:36.959056-06:00",
   "b677ee2f69bf78d4": "2026-12-15T07:22:22.421573-06:00",
   "b6bdd82f7a97fb0d": "2026-12-15T08:22:18.996284-06:00",
   "b6fdb2f62d0817c8": "2026-12-14T16:52:21.397039-06:00",
@@ -9381,7 +9598,9 @@
   "c1e51ee96d0e5526": "2026-12-14T12:22:28.629352-06:00",
   "c23610ad766762a8": "2026-12-16T15:22:41.701184-06:00",
   "c260c2470dfd0a6d": "2026-12-15T07:22:22.421573-06:00",
+  "c26810dac2a85885": "2026-12-17T11:10:36.959056-06:00",
   "c29fec7a6658b871": "2026-12-16T13:22:18.795544-06:00",
+  "c3cc3f5ed5ef5967": "2026-12-17T11:10:36.959056-06:00",
   "c4ce72a4f6d6f01a": "2026-12-16T09:22:18.727986-06:00",
   "c4f8d0210feafa41": "2026-12-15T12:22:17.692711-06:00",
   "c52cbe62a708ed2f": "2026-12-14T13:22:25.153561-06:00",
@@ -9441,6 +9660,7 @@
   "d3fd603cd19bb780": "2026-12-14T12:22:28.629352-06:00",
   "d43154cde534bc6d": "2026-12-15T07:22:22.421573-06:00",
   "d4d7374f7a112459": "2026-12-17T07:22:18.356319-06:00",
+  "d557ea9aec03b634": "2026-12-17T11:10:36.959056-06:00",
   "d55d1713eb1ed214": "2026-12-17T07:22:18.356319-06:00",
   "d5a82d2ade26c421": "2026-12-17T10:22:19.798594-06:00",
   "d5c5b5f590af15d5": "2026-12-17T07:22:18.356319-06:00",
@@ -9457,6 +9677,7 @@
   "d79e51d23d8ece06": "2026-12-14T15:22:24.961087-06:00",
   "d8604b08a5cfe311": "2026-12-15T07:22:22.421573-06:00",
   "d8a59953e0f10083": "2026-12-15T12:22:17.692711-06:00",
+  "d999c898edd75ac0": "2026-12-17T11:10:36.959056-06:00",
   "da0385ca4fa6febd": "2026-12-16T14:14:38.150957-06:00",
   "da19d5a7e4689956": "2026-12-16T03:52:21.748842-06:00",
   "da33bf0e5399dfd2": "2026-12-16T09:22:18.727986-06:00",
@@ -9537,6 +9758,7 @@
   "ec9b7af37528a025": "2026-12-17T07:22:18.356319-06:00",
   "eca5a6d4d4f82e69": "2026-12-16T07:22:20.866925-06:00",
   "ecf4f2c42b9855e5": "2026-12-15T08:22:18.996284-06:00",
+  "ed0bf30b2de0b9ec": "2026-12-17T11:10:36.959056-06:00",
   "ed1f977e67d553ba": "2026-12-15T07:22:22.421573-06:00",
   "ed3052184e0f8498": "2026-12-16T15:22:41.701184-06:00",
   "ed3b4327bea68297": "2026-12-15T08:22:18.996284-06:00",
@@ -9567,6 +9789,7 @@
   "f445df6bb7b75c9c": "2026-12-16T13:22:18.795544-06:00",
   "f50b7a35b74a36ab": "2026-12-16T14:14:38.150957-06:00",
   "f541421940ae3bd0": "2026-12-15T07:22:22.421573-06:00",
+  "f5a4c810a2b271f3": "2026-12-17T11:10:36.959056-06:00",
   "f5ee1c835ae98393": "2026-12-17T07:22:18.356319-06:00",
   "f61f7a220be564e1": "2026-12-17T07:22:18.356319-06:00",
   "f672efcbe7e6017b": "2026-12-16T12:22:25.734419-06:00",
@@ -9638,6 +9861,7 @@
   "hourly:2026-12-17T08": "2026-12-17T08:22:28.686254-06:00",
   "hourly:2026-12-17T09": "2026-12-17T09:22:20.480190-06:00",
   "hourly:2026-12-17T10": "2026-12-17T10:22:19.798594-06:00",
+  "hourly:2026-12-17T11": "2026-12-17T11:10:36.959056-06:00",
   "morning:2026-12-15": "2026-12-15T07:22:22.421573-06:00",
   "morning:2026-12-16": "2026-12-16T07:22:20.866925-06:00",
   "morning:2026-12-17": "2026-12-17T07:22:18.356319-06:00"
