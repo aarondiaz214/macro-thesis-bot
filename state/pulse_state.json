@@ -2528,6 +2528,15 @@
    "theme": "War & geopolitics",
    "title": "US Air Force puts Sentinel nuclear missile cost at up to $185 billion",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2pyaDZqbWQ4OGpobUs0UlhVX1ZmZmtmM0FBQWZmZGpJQTM3d1dRSW5MMkxiaFBLS2tQX01lVnRhSVY2anN2Vi1NNlNKU1pEYi14ZXpxU1Babk9DdHFOMWZLMjIxeGRLci03aWlrTjhnckxYb1hKRnBmU2xxdFpLaUtaa3l4eThLTmU1LTFhTFdqYmpzbHBwdjBoV2tKbEp2OFVEcThhemNVSGRxRV9OMGhfczZBcjlVMEpxcDJHbkZWVTQ?oc=5"
+  },
+  {
+   "n": 3,
+   "score": 5.5,
+   "source": "Reuters",
+   "t": "2026-12-17T03:52:20.698823-06:00",
+   "theme": "Oil & energy",
+   "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5"
   }
  ],
  "feeds_seen": {
@@ -2576,149 +2585,6 @@
   ]
  },
  "recent": [
-  [
-   [
-    "2027",
-    "federal",
-    "forecasts",
-    "hikes",
-    "president",
-    "rate",
-    "reserve",
-    "york"
-   ],
-   "2026-12-15T15:22:21.526865-06:00"
-  ],
-  [
-   [
-    "decline",
-    "illegally",
-    "invaded",
-    "kushner",
-    "repeatedly",
-    "russia",
-    "say",
-    "ukraine",
-    "whether",
-    "witkoff"
-   ],
-   "2026-12-15T15:22:21.526865-06:00"
-  ],
-  [
-   [
-    "happens",
-    "history",
-    "nvidia",
-    "plunge",
-    "stock",
-    "suggests",
-    "what"
-   ],
-   "2026-12-15T15:22:21.526865-06:00"
-  ],
-  [
-   [
-    "plunge",
-    "profit",
-    "puma",
-    "shares",
-    "warning"
-   ],
-   "2026-12-15T15:22:21.526865-06:00"
-  ],
-  [
-   [
-    "bank",
-    "canada",
-    "costs",
-    "fuel",
-    "governor",
-    "have",
-    "inflation",
-    "lower",
-    "reduced",
-    "risks"
-   ],
-   "2026-12-15T15:22:21.526865-06:00"
-  ],
-  [
-   [
-    "2027",
-    "bit",
-    "inflation",
-    "likely",
-    "moderating",
-    "quite",
-    "yardeni"
-   ],
-   "2026-12-15T15:22:21.526865-06:00"
-  ],
-  [
-   [
-    "deal",
-    "g20",
-    "pens",
-    "trade",
-    "vietnam",
-    "watch"
-   ],
-   "2026-12-15T15:22:21.526865-06:00"
-  ],
-  [
-   [
-    "but",
-    "close",
-    "energy",
-    "jumps",
-    "oracle",
-    "shares",
-    "stocks",
-    "weigh"
-   ],
-   "2026-12-15T15:22:21.526865-06:00"
-  ],
-  [
-   [
-    "2026",
-    "control",
-    "dow",
-    "market",
-    "nasdaq",
-    "negative",
-    "seize",
-    "sellers",
-    "stock",
-    "turn"
-   ],
-   "2026-12-15T15:22:21.526865-06:00"
-  ],
-  [
-   [
-    "bank",
-    "canada",
-    "driven",
-    "posed",
-    "risk",
-    "selloff",
-    "tech",
-    "warns"
-   ],
-   "2026-12-15T15:22:21.526865-06:00"
-  ],
-  [
-   [
-    "benefit",
-    "broadwind",
-    "employee",
-    "inc",
-    "plans",
-    "suspension",
-    "temporary",
-    "trading",
-    "under"
-   ],
-   "2026-12-15T15:22:21.526865-06:00"
-  ],
   [
    [
     "000",
@@ -6889,6 +6755,25 @@
     "sentinel"
    ],
    "2026-12-16T21:22:18.232531-06:00"
+  ],
+  [
+   [
+    "attacks",
+    "concerns",
+    "east",
+    "extend",
+    "fan",
+    "gains",
+    "middle",
+    "oil",
+    "prices",
+    "reuters",
+    "revive",
+    "rise",
+    "supply",
+    "tanker"
+   ],
+   "2026-12-17T03:52:20.698823-06:00"
   ]
  ],
  "seen": {
@@ -7511,6 +7396,7 @@
   "ba1809ed38324e15": "2026-12-15T07:22:22.421573-06:00",
   "bb68e86f74543576": "2026-12-15T16:52:18.728904-06:00",
   "bbb60b3460dc72be": "2026-12-16T08:22:24.499601-06:00",
+  "bd31af44cb0faccc": "2026-12-17T03:52:20.698823-06:00",
   "bd3f210fb75d9132": "2026-12-14T07:22:31.846526-06:00",
   "bd75c69a6beb5489": "2026-12-16T15:22:41.701184-06:00",
   "bd969121d9b6d331": "2026-12-14T11:22:19.280041-06:00",
