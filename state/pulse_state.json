@@ -2,60 +2,6 @@
  "day_log": [
   {
    "n": 1,
-   "score": 4.5,
-   "source": "Nasdaq",
-   "t": "2026-12-18T15:03:20.010390-06:00",
-   "theme": "Fed & rates",
-   "title": "Gold Slumps Amid Intensifying Fed Rate Hike Expectations, Profit-Booking",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMFpvR1ByUTRKbk9aSURYLXd0TjB6aU5wb1RYNmFSdjZDNWNGSnNkTHQ5Z2FKMHJUWDFzdG42azJKZkoxTG1DS3Y4WkF4UE5ZaHVwWkl6d2tTNk1yeVlvaUZ2SnlUSVh6YnhoUnNRZmlEX285V1VwU2JmNzdvWGZ5bm90N2pNa2JHc3U2RGtsbVdVTTluUVdPenpLeFRBWGR2WU0wWkFB?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 4.5,
-   "source": "CNBC",
-   "t": "2026-12-18T15:03:20.010390-06:00",
-   "theme": "Fed & rates",
-   "title": "Goldman's Tony Pasquariello on the Fed: The third and final rate hike will be in January",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSEhaZkJocktPT3lzRkctTXJPMjMzOUQwWk1ZRTJwZ3lqR1AwRGE5WlJjTDh2NGI2bnB1QzFnV3o1TnE5dWFWS1FvNW5DcHVVX2ExSGV5aGRieFVheVZVcGZNRXNod09VOTRQdmRfQnVwZVNJU2o0eFFISFpTQ2ZVal9leEZLTnFfcmhZV0FGUUFWTHFLVExHVU5rRGI1Z3ZiSEpFMkx5WjI0cjBuNjZRXy0wX3BidzhEZm1xSVd2MldQV2cwSzBKZw?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 3.5,
-   "source": "MarketWatch",
-   "t": "2026-12-18T15:03:20.010390-06:00",
-   "theme": "Markets",
-   "title": "Perella Weinberg\u2019s stock plunge exposes Wall Street\u2019s increasing run-on-the-rainmaker risk",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOGh3YlJLNnVTSF9tX2ZhX1ZwZ1BlbkdFQUhqbGNIYkNPYkVObUo1VGduYl9hOEVhd3g1UHlyMVVfTmkyTHRKUWxpd3JJRWFxSVAwVGlXU09pYzhsYWtDVnpLdkgyc3dRLURzUFdGblltb0o3Z2NRUWVMT2hWSFRJNERJcm01UWhxdGZwYnhpd3liWGN5OWJsMHZtTmdreThjd2hGUXFsU3FnWEdTSy1HN2w3VlY0cUJUUzRhOVVqTmJ0X3FKT2lQQ1NQYw?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "The Hill",
-   "t": "2026-12-18T15:03:20.010390-06:00",
-   "theme": "Tech, AI & chips",
-   "title": "Rolling blackouts possible across DC region next summer as data center demand grows",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXBQRU5jeVJNakp0TUQxTWhfbWhrR2hVZkRCWTlnczdBcW1oZ3NxWVVQd09QTGlSSmdKWWZhcmhYZ1dfSEdrcWFyZnJhQ0QtdXdKMVl6S09PZE55V0trQWZPd1hkcGFkUmRHSUtWNmdBV0Vxekdoc1JzNlFzdTY2dUlEVWltVXJIS0xwTEFScWUycTVrTzVBZ1dkYWRfS1hGeUJhU2ZtcV9hSVpDMXfSAbMBQVVfeXFMTmhlcm4zRXU1N096ajBiOTRVb3gtbEVUaEVUekZKNUlHMk1UQ1YzMDZfdUhXcEZNcVpCRFoxMlJub1FPN21SdzEtaG8xUDZWN1hRZ195SGxhckR3RXNxQmsxd0JTSU84VEJmWElhc3FDUGFFNjZwdnFvR1otdC15Z1c1UTFGZHV1emtMeHU0cF8xcTNwQ3UzcXJ4VjV3NjdEaUlzZENsRzNfaGRKZHVBR0pEdEE?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Barron's",
-   "t": "2026-12-18T15:03:20.010390-06:00",
-   "theme": "Markets",
-   "title": "Anthropic\u2019s Furious Stock Rally Is Outrunning Wall Street\u2019s Bulls",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BN25pbmxfSjVPU1otVVZzUUlJbWV5QkVmVlRsbFVJZUpueUs1b0NBODdMSm82TFJ2bVBiX19zbUNXUl9WTWRuVlA0ZUpGVXY4Y25TMnZOUF9VREZQN29NWkQwSXRQcEUtNGZUN3Y1VVliZjZQM01QdHhabGlTZw?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Yahoo Finance",
-   "t": "2026-12-18T15:03:20.010390-06:00",
-   "theme": "Markets",
-   "title": "Wall Street stocks rally rolls on",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUs2NVc5djR2ZnVKRHdBTmFMQkdQMDlGeHZMcXBjNXExV1JnX0pWV2ttNC03ZndUSGliME9TR0JnTm96SVF1alVZQ3FZVU9YR2hTZVVnNkFGMjJhN05UTmRPSnNuRjUtXzdHWkhyNlE1YWoya0tmWmktUy0yc2dLbXVvTUp3TmRiQ050YjFxREU4WVhaSHFTSnN6ZFBzU2NuVHZyN0VVTQ?oc=5"
-  },
-  {
-   "n": 1,
    "score": 6.0,
    "source": "Al Jazeera",
    "t": "2026-12-18T16:52:20.637855-06:00",
@@ -1861,7 +1807,6 @@
   "29d2f1ec9fbb32c4": "2026-12-17T14:22:16.970201-06:00",
   "29d3fd2edbdeb5ce": "2026-12-17T12:22:25.860034-06:00",
   "29f0215da4a469e3": "2026-12-18T07:22:28.130268-06:00",
-  "2a206a1eb97ee66c": "2026-12-16T21:22:18.232531-06:00",
   "2a53e1c09a335c55": "2026-12-17T11:10:36.959056-06:00",
   "2a5a536b10f41e7d": "2026-12-17T10:22:19.798594-06:00",
   "2a6e99f02c3ef995": "2026-12-17T16:52:22.052518-06:00",
