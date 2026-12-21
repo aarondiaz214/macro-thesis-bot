@@ -1,5 +1,15 @@
 {
- "day_log": [],
+ "day_log": [
+  {
+   "n": 2,
+   "score": 4.5,
+   "source": "Reuters",
+   "t": "2026-12-20T23:51:17.573576-06:00",
+   "theme": "Oil & energy",
+   "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5"
+  }
+ ],
  "feeds_seen": {
   "bls": [
    "https://www.bls.gov/bls/"
@@ -46,7 +56,25 @@
    "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm"
   ]
  },
- "recent": [],
+ "recent": [
+  [
+   [
+    "attacks",
+    "east",
+    "middle",
+    "oil",
+    "prices",
+    "reuters",
+    "rise",
+    "stoke",
+    "stoked",
+    "supply",
+    "uncertainty",
+    "worries"
+   ],
+   "2026-12-20T23:51:17.573576-06:00"
+  ]
+ ],
  "seen": {
   "000a18dd68e7cb7c": "2026-12-18T08:22:29.305311-06:00",
   "00d0bbe1453d9c47": "2026-12-18T11:22:24.154154-06:00",
@@ -271,6 +299,7 @@
   "e9c25d24d2dc6d13": "2026-12-18T08:22:29.305311-06:00",
   "eb530ee246d1fb06": "2026-12-18T07:22:28.130268-06:00",
   "ed615f764abb151c": "2026-12-18T08:22:29.305311-06:00",
+  "ee4f5692b760b340": "2026-12-20T23:51:17.573576-06:00",
   "ee5fa6cd5e690142": "2026-12-18T16:52:20.637855-06:00",
   "ef0c91f639f7a859": "2026-12-18T08:22:29.305311-06:00",
   "f10f2825da55a8b4": "2026-12-18T10:22:19.710810-06:00",
