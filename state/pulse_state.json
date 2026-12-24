@@ -2,69 +2,6 @@
  "day_log": [
   {
    "n": 1,
-   "score": 2.0,
-   "source": "Forbes",
-   "t": "2026-12-23T10:22:27.850630-06:00",
-   "theme": "Tech, AI & chips",
-   "title": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWpSMWgwWGRXYVN2Vk5CdDZOQnhyS2tPbzNQSGNqcGNnTmpKc1pFN25kaVVtZ3FmeUhGcnhWUTRMOGwzeWR2SzZzZFB2Y0NXNmRWTU1WcmZMWWFvMGI3dHRTWkdFZjZmS1Z6RTNWYUxFakp0UkR3UU9PVy0xSUNWSXRBU0U3b2tVSVNyazMtOHJuQkxpYW5yazFXZ3NFX0EzWF9FLURnYjhVOUlzMEIxbENVdnpaSnpHd0VjZUVMRzJ4MGpGMkhWYm9OcnU2X1pGUy1laEo4M2JETVFqMmc?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "CNBC",
-   "t": "2026-12-23T10:22:27.850630-06:00",
-   "theme": "Tech, AI & chips",
-   "title": "Semiconductor rally needed to sustain 2026 market gains: Evercore's Emanuel",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYUtVTFhwN1M3VkFRUk9yOWpKSTVPRV9IYzhveDZDV1dJeDRZOGw3WG0tY1ZsX2hzM0FqMl9sUlp0ZGNjOU1oaThwSVhPVGxiQzhiTHdnZUZZUFpLT2ZweG5GZnBYT2VrLW9RcHFLbGhQdWVTX2UxWFJZdzFkOVdBWDlLNnFSR0l1U3BiZkIzVzRyYVVUU1VJZ2tUTDNlTmxYdy1kZ1dTU0tTdzExek5jZjZnbC14a3c?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "CNBC",
-   "t": "2026-12-23T10:22:27.850630-06:00",
-   "theme": "Tech, AI & chips",
-   "title": "SpaceX-Nvidia deal signals AI power consolidation, risks: Big Technology's Kantrowitz",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdmUtdTZEQmxPMlJ2QjFKbzJZNHc2ZlM1OFFKWG9lbUtWTUxYempYa2ZuS3NtdjVMNmZ1QWlZWVZQRlc3NzlhcUJwbHBsdTFyallQRjBjY0hfZXFlc1g5N3k5Y2lFa3ZkMXYtcHBaYkR0LVdRRUQtdElLRjY5ZFAtMF9nZFg1UDF4WENuM3NHT1JZTUo4dVBrMkRLejFDeXFRWWN6U1FvR2dVQnVPcUZ6di1LcmVPZWI5N3F5VVZHcmt6b1U?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-23T10:22:27.850630-06:00",
-   "theme": "Markets",
-   "title": "ClearOne, Inc. Receives Nasdaq Hearings Panel Decision Regarding Continued Listing",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDhWU0NoVUtRLWxOT3JZalJPT3dlcl90ZnpxVEkzck55dHhpczRPNllvMk95Qngwb2hIelF0LVpxeGQyU09DMnMyMDZlQlNSaHo1YzM0RVItRlVaeXhaMXUwMWx3TTZubkhjZ3N2cEFtQmZMNHBtbXluMDhlem82bU1rcUR1RXBOS3duLWJKbVdRZTJPdUl4WDN4R2I4MU9qZjdRdks0R2hLY1p5MTBMSnNR?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Yahoo Finance",
-   "t": "2026-12-23T10:22:27.850630-06:00",
-   "theme": "Markets",
-   "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors Today",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXNqMWhwdDZXeWxvcldQenFkN0ZPWWU5Tk8zWHhDYnJpX2RRUUtpS2N1TmI1NXRsSklHaWxSWHFTVUhqX3lKSWM1X2h0RS1yVUR6QTlKeUNIVFBYRGIwVnNmUkJ5QXBzdzFhNGxwWnpsZXFHamRMZlpFOEc2dVBTQ1lZdE9FeUZkMXpDU2ZSNFhrZ0Z6RjN3?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-23T10:22:27.850630-06:00",
-   "theme": "Markets",
-   "title": "Why USA Rare Earth Stock Popped on Wednesday",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FekZEZ1AtYXJRYVFJX2RXdmhKMm1TaDdlanhZc05MY3FQTUxscGJDV19lQ1o3UUdiZGg3T2VDSmpCaVVnbTFtVmFaRi1lR0J6aGhpM1NUZTluLVdjOE9oRUNNbGZPaHFpOEFVNkZ6djlicWZWZVgxVlhERFNCdw?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Seeking Alpha",
-   "t": "2026-12-23T10:22:27.850630-06:00",
-   "theme": "Markets",
-   "title": "Stock market mixed as investors assess key economic data (COMP:IND)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZjZydzFaSmQtb2cxaDF1emZtTnRfYWFaVEMzLU9Kc0FuZTIzc0M0M1FNUzFIMjhfT20xNUdLenNrQk1VV25RNUtuNTZUS2Fob3ZRUktnVHRsRE4wOXBUNHlWOUh6TzR2WXlNOExTYVprTlFOOEhRZFp6dnJKalFTcDNvOGYxZUUw?oc=5"
-  },
-  {
-   "n": 1,
    "score": 4.5,
    "source": "Barron's",
    "t": "2026-12-23T11:22:24.637711-06:00",
