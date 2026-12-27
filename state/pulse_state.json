@@ -2,60 +2,6 @@
  "day_log": [
   {
    "n": 1,
-   "score": 3.5,
-   "source": "WSJ",
-   "t": "2026-12-25T14:22:25.948421-06:00",
-   "theme": "Tariffs & trade",
-   "title": "Opinion | The Cost of Auto Tariffs: $103 Billion",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ1ZXQ1NnbUd3NHBOOWJ2cl9DeGprbDMtdTQwYXF4OG9QTjZhc3BkS1BVbjVON2R3UTVpSkZqNnVnemJXV29XYlMyU3B3cHhmZjJCY2xKWURxU3Vsalk2eTlycEd2cUhwM1AtSVhObDd1QnZ6RTZXWkxTYXJnUXgwOExpSFhrdw?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 3.0,
-   "source": "Financial Times",
-   "t": "2026-12-25T14:22:25.948421-06:00",
-   "theme": "War & geopolitics",
-   "title": "Finland says downed object was probably a Russian cruise missile",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZzJTazRBUEo0M0c4QUpTZ2dVTXdvLUk1a2VVMEV4T0NvSFNzUFd2N3VNN05fUnlHeUVscnRlc21VUUd2MDlhdXpsWGZBRFVSUF9QYlBYSGZnNnVIczFGLWFtQm4zZTlRN0RYUFB1WkJqY0NUVktRaUNmbC1DWkF2ZzVlaXM?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 3.0,
-   "source": "Fox News",
-   "t": "2026-12-25T14:22:25.948421-06:00",
-   "theme": "War & geopolitics",
-   "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0NacjhmcWFSN0NjaHJ4UVZ4UHVXQWJsUUF4aVl3bjRFVnBZTHJRWkZFQTlrX0VyaFMxcEEzdGZVZC1lVWluYVpkU0hlVFQxNDU0SkNobGtCOG9LS1pseTEzN0xuYTlLZmp3d20zMXJkbGc4WFFfZS1SQlRqY0dnRXRUejJfN1hmN1gzalpXMEpPTFlJQmtWOHRhb290MEotdnBZ0gGoAUFVX3lxTE9vdk5QUVptc2hhUzVzaENHT3VoUE1aV1NNSVVZc0VvbEJ4UFk0RjFQaktJY0tyRC0zQmRaVFFYMjRyVXNMR2VsLThwUzVfNTVDcmxMNnRJN09RXzNXN0hRbkxfZTJNWWpkV3g0Rkt6aTQ5bENtaW53akRLZ1NrSjlWWDl0eXEwOHVNSFVmMnppNl9VMVFzdkhQNC1JU3BYWnFFSE5YSE55Zw?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Yahoo Finance",
-   "t": "2026-12-25T14:22:25.948421-06:00",
-   "theme": "Tech, AI & chips",
-   "title": "3 Semiconductor Stocks to Watch as US China Chip Export Rules Tighten",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU0xpT0FxSlpXY2tBLUUtMERkaUNUWFR3eUJlOGExQnl2SThDRnJFNm5GUUNUV2lRaUx6Vmo1TDNkTXlWQXVGS3c0LTZWcmxCZmVFR2hYNnRpMlFwdW5OOGVLUGxNbVhRYlhkMGNPNlJwSTBmNGpCYkVlbFZWcTZ0dUdoTTJVN002bkJMbEpLbTRaT3laY3pF?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "WSJ",
-   "t": "2026-12-25T14:22:25.948421-06:00",
-   "theme": "Markets",
-   "title": "Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejU1MXQ3Zk0xNS1mdkFMYWw2QzMxMk80bFJaQVRzZFBYRGMxbHpCZ2NLN3I3VGVhS3o0NW56ZkRSTDFXRm9yYS1IVXpHTEEzUGZMdFNYQzhUS0JiNzJwQkM2bnlLNUlGLVk0OXRmVUNJZVZTajRTYWtGMTFfZjg5ekpXR0NPUVZKU2JvV0drWnRzQWh6ek5mNXZnRE5MZV8wYTFuTkRUQXZLRkZxMmM1MXl6QQ?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "WSJ",
-   "t": "2026-12-25T14:22:25.948421-06:00",
-   "theme": "Markets",
-   "title": "The Quad God. A Red Card. And a Last-Second Tip-In\u20142026 in Sports.",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVUF5M0hhUUJDMERzUnVyU1UxWTgxT0ZmWlBpaDFXQUFYMUE5S2V1T0xBNVBtYzBBT3lsQ2RJOThaejZaNlpseWR6cFNjY3JqU1Z1QTNSd0Q3aVVadTdkQ0pmeXBCVjhtaXBTTUxEcnl3SHFxc0wydDRTelFZTGF0SXNB?oc=5"
-  },
-  {
-   "n": 1,
    "score": 6.0,
    "source": "Al Jazeera",
    "t": "2026-12-25T15:22:27.656314-06:00",
