@@ -2,69 +2,6 @@
  "day_log": [
   {
    "n": 1,
-   "score": 2.0,
-   "source": "Seeking Alpha",
-   "t": "2026-12-29T11:22:23.729205-06:00",
-   "theme": "Tech, AI & chips",
-   "title": "I Wouldn't Be Sleeping On A Semiconductor Revival In 2027",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0JpbzVUMWpwczVKbGYyRHA4SnkwVm5xMmdlSzNpbm5yMHdud01yZG1jM1hraGo0aUdjUERTdGF4RF9CRUN5aXpvem42VktGM0NOdFRSOUZUZ1BsdFNXLUU2U19kS3RXX0tsWFVlX3hOZHc0Y1V1Rl9wU1hwUFRWZ18yUkI1UEJveU0tSjRzZ3lWY1FSMUFMbDR4Z2hpdw?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Yahoo Finance",
-   "t": "2026-12-29T11:22:23.729205-06:00",
-   "theme": "Tech, AI & chips",
-   "title": "Here\u2019s What Solidifies NVIDIA\u2019s (NVDA) Position in AI Workloads",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVZ5R2RESnMwd2tMWjAtNENmQ1psbVh2b2dJWFc2Y1pRMEhNVzJjbEpvbDQzNnIxNjRvdURtU0owX1JJdFdrTDBFVXdxSzcyRFJobi1XRzFEdjZGbHFoZjhNand3bjFFX0Rrby16S0hqcjhTME5qNDJxZTJUQmhNdFQydThWa1VCNEVXZkltS0E2N04xUUJFU2NfWGp1MmM?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-29T11:22:23.729205-06:00",
-   "theme": "Markets",
-   "title": "Is the S&P 500 About to Avoid an 85-Year Historical Anomaly?",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORzU4czg2OGtuXzFvZVRJbFEzdDlUTHpPcmg3SVBZVzVYcGs1OE1Nc0RLTHBxQ2kzcHBFUU94RnIwMmZ4TmtTa0hlaHgydmRVdnQ3cmg4N0R4X2NJSURjYTZlWm9xWnpvaXQ0MWgteWRldTliNWdzYVpuVXZGM0xEZWVtUQ?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-29T11:22:23.729205-06:00",
-   "theme": "Markets",
-   "title": "Stocks Pressured by Chipmaker Weakness and Rising Bond Yields",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2JqU0g2Nnl4aFlEVjFQUWRSbng1TWROR3dnRDd3NWNVYWJPMVZGbVpBekdNeTNiSVJzNEFjQloybWJ2OTVhc2NlUlV2SFE4UWwwX1BnNGdLVVpxekNoVzJmV3NpUGlZSEM5UmZwQzdBa0JpNEctbWcydW56bUF5YWhlc1pHdlVDZmxZcThnOERhckg0?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-29T11:22:23.729205-06:00",
-   "theme": "Markets",
-   "title": "Haleon plc Announces Transactions in Own Shares",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVlQxWjVNaU5VY2RyTWdNSGwwc3NjOGZSdTZjY0NSTm1qNFdoRjdEZXdEeEh2b29fSnVZN19zbDJMSzk5d1NRUm90VHRBMTVsRHFsZmhNTlhvaExhZklBTWh0bVZrdXo4NTlkSFdVTGxQUEVDMFdmY2Y0czdNOENIUS1fZTg?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-29T11:22:23.729205-06:00",
-   "theme": "Markets",
-   "title": "Tuya Inc. Grants 54,000 Restricted Share Units Under 2024 Share Scheme",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZDE0djJzeVhWWHdmWHA3TThOTXAzOWM1QnIyTU84VVJRLUNpdnIxZjZtTEdRblZfcG9faFVLMkpPbGJqcG94SVc4Z0Nhd1BnelIyQ3JyNlFkRkhtTXI0M0VVaFF2QXN0eF9LOXVqTEtGUEZ3emtKVmhZMEk3c2hRUXRtREdBZFhzOTRxMFRTalRuUloxSG04ZzRQcm9KTTB5b3c?oc=5"
-  },
-  {
-   "n": 1,
-   "score": 2.0,
-   "source": "Nasdaq",
-   "t": "2026-12-29T11:22:23.729205-06:00",
-   "theme": "Markets",
-   "title": "Case-Shiller Moderates, and Notes on Export Controls Act",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPam5hRGp2ZEJRMGdteHZoWjI0SkhZNVBlRzFFQWNoZmFaMmxIWE5oSUZpUUlBYlpOM0N3Q1p5UjYwei1rTnNFS0hZcWFEdzhtZ3VqMmU5SkVGV1l0OFRaWm5OX1F1NS14T25nTWo2bHV4a3RZMWRxWjNnWVo4MERIbVp6QnRuSUJyMXZPVg?oc=5"
-  },
-  {
-   "n": 1,
    "score": 4.5,
    "source": "Barron's",
    "t": "2026-12-29T12:22:21.975241-06:00",
