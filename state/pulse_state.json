@@ -1871,6 +1871,15 @@
    "theme": "Fed & rates",
    "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmFrY2dTU3VjMXBfbkZpdVNwM0toS0M0NW9TVk9URjJZd1BIYk85V3RlZ3pyb0RaREtNd3ZqMDZGcDVJZU4xSjZiSTh4Z1VoNU9vWDhCZVRubi1lZzZUWjUwV3U5b2dxNkZYVUtxdG5fTEd3YnFmcnFRRE5jTERMN3hKWTktNUlZa2tvYlBqYldXUzFUdDNMV1M0RmZraFlkLWh5VEJRdF8wSzZwb0JhUg?oc=5"
+  },
+  {
+   "n": 2,
+   "score": 5.5,
+   "source": "Bloomberg",
+   "t": "2026-12-30T23:52:22.801837-06:00",
+   "theme": "War & geopolitics",
+   "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEJKZ2NwQ2Noem9aemlFOVN3M2ZlbkVXLVBYcU9Va3B2MDJnZXdHT0NmNHo4c2NnMkNTT2hiZkpGc0JPUTV6WlFlenlZNXF0UFVad2p1Wk9YLS1TUXNna2JsR1JfSUY1TjJSRGsxc2dhVUxwdXh6aE52SEw1WFQ4d2t4WTJ4TjRqVnRQa3VWaWR5elJielVvYUMtQ1RDdTNpYmFVeVUxWS1ZYUZDQ21SVXF3?oc=5"
   }
  ],
  "feeds_seen": {
@@ -1921,156 +1930,6 @@
   ]
  },
  "recent": [
-  [
-   [
-    "2027",
-    "bubble",
-    "burst",
-    "crash",
-    "market",
-    "popular",
-    "prediction",
-    "stock"
-   ],
-   "2026-12-29T11:22:23.729205-06:00"
-  ],
-  [
-   [
-    "chief",
-    "iran",
-    "israeli",
-    "meets",
-    "move",
-    "next",
-    "scoop",
-    "security",
-    "trump",
-    "vance",
-    "weighs"
-   ],
-   "2026-12-29T11:22:23.729205-06:00"
-  ],
-  [
-   [
-    "crude",
-    "dangote",
-    "domestic",
-    "increasingly",
-    "nigerian",
-    "refinery",
-    "relies"
-   ],
-   "2026-12-29T11:22:23.729205-06:00"
-  ],
-  [
-   [
-    "grip",
-    "huang",
-    "loosens",
-    "market",
-    "nvidia",
-    "persist",
-    "troubles"
-   ],
-   "2026-12-29T11:22:23.729205-06:00"
-  ],
-  [
-   [
-    "2027",
-    "big",
-    "looming",
-    "nasdaq",
-    "nvda",
-    "nvidia",
-    "rating",
-    "risks",
-    "upgrade"
-   ],
-   "2026-12-29T11:22:23.729205-06:00"
-  ],
-  [
-   [
-    "2027",
-    "revival",
-    "semiconductor",
-    "sleeping",
-    "wouldn"
-   ],
-   "2026-12-29T11:22:23.729205-06:00"
-  ],
-  [
-   [
-    "here",
-    "nvda",
-    "nvidia",
-    "position",
-    "solidifies",
-    "what",
-    "workloads"
-   ],
-   "2026-12-29T11:22:23.729205-06:00"
-  ],
-  [
-   [
-    "500",
-    "about",
-    "anomaly",
-    "avoid",
-    "historical",
-    "year"
-   ],
-   "2026-12-29T11:22:23.729205-06:00"
-  ],
-  [
-   [
-    "bond",
-    "chipmaker",
-    "pressured",
-    "rising",
-    "stocks",
-    "weakness",
-    "yields"
-   ],
-   "2026-12-29T11:22:23.729205-06:00"
-  ],
-  [
-   [
-    "announces",
-    "haleon",
-    "own",
-    "plc",
-    "shares",
-    "transactions"
-   ],
-   "2026-12-29T11:22:23.729205-06:00"
-  ],
-  [
-   [
-    "000",
-    "2024",
-    "grants",
-    "inc",
-    "restricted",
-    "scheme",
-    "share",
-    "tuya",
-    "under",
-    "units"
-   ],
-   "2026-12-29T11:22:23.729205-06:00"
-  ],
-  [
-   [
-    "act",
-    "case",
-    "controls",
-    "export",
-    "moderates",
-    "notes",
-    "shiller"
-   ],
-   "2026-12-29T11:22:23.729205-06:00"
-  ],
   [
    [
     "fed",
@@ -6044,6 +5903,24 @@
     "steadies"
    ],
    "2026-12-30T19:22:25.840726-06:00"
+  ],
+  [
+   [
+    "2013",
+    "bite",
+    "dim",
+    "gold",
+    "heads",
+    "hikes",
+    "rate",
+    "set",
+    "shine",
+    "since",
+    "war",
+    "worst",
+    "year"
+   ],
+   "2026-12-30T23:52:22.801837-06:00"
   ]
  ],
  "seen": {
@@ -6645,6 +6522,7 @@
   "de03d0552408382a": "2026-12-29T07:22:21.317638-06:00",
   "de1716042e1787ce": "2026-12-29T12:22:21.975241-06:00",
   "de3e9dbd8ad25698": "2026-12-29T08:22:21.380488-06:00",
+  "df01b6ed046b94cf": "2026-12-30T23:52:22.801837-06:00",
   "df392e5317cfc838": "2026-12-28T07:22:26.320175-06:00",
   "df8a6e75004480fa": "2026-12-29T12:22:21.975241-06:00",
   "e062321d0ba0eff5": "2026-12-29T12:22:21.975241-06:00",
